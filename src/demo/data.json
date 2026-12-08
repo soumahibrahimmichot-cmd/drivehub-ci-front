@@ -1,0 +1,2834 @@
+{
+    "brands": [
+        {
+            "id": 23,
+            "name": "BYD",
+            "slug": "byd",
+            "logo": null,
+            "is_active": true,
+            "sort_order": 0
+        },
+        {
+            "id": 24,
+            "name": "Chery",
+            "slug": "chery",
+            "logo": null,
+            "is_active": true,
+            "sort_order": 0
+        },
+        {
+            "id": 25,
+            "name": "Haval",
+            "slug": "haval",
+            "logo": null,
+            "is_active": true,
+            "sort_order": 0
+        },
+        {
+            "id": 26,
+            "name": "MG",
+            "slug": "mg",
+            "logo": null,
+            "is_active": true,
+            "sort_order": 0
+        }
+    ],
+    "categories": [
+        {
+            "id": 24,
+            "name": "Berline",
+            "slug": "berline",
+            "image": null,
+            "is_active": true,
+            "sort_order": 0
+        },
+        {
+            "id": 26,
+            "name": "Citadine",
+            "slug": "citadine",
+            "image": null,
+            "is_active": true,
+            "sort_order": 0
+        },
+        {
+            "id": 25,
+            "name": "Pick-up",
+            "slug": "pick-up",
+            "image": null,
+            "is_active": true,
+            "sort_order": 0
+        },
+        {
+            "id": 23,
+            "name": "SUV",
+            "slug": "suv",
+            "image": null,
+            "is_active": true,
+            "sort_order": 0
+        }
+    ],
+    "vehicles": [
+        {
+            "id": 70,
+            "name": "H9",
+            "name_en": null,
+            "slug": "h9-12391",
+            "year": 2023,
+            "price": 1000000,
+            "compare_price": null,
+            "mileage": 2590,
+            "fuel_type": "electrique",
+            "transmission": "automatique",
+            "seats": 7,
+            "status": "disponible",
+            "is_featured": true,
+            "is_active": true,
+            "brand": {
+                "id": 23,
+                "name": "BYD",
+                "slug": "byd",
+                "logo": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "category": {
+                "id": 25,
+                "name": "Pick-up",
+                "slug": "pick-up",
+                "image": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "primary_image": {
+                "id": 157,
+                "url": "https://images.unsplash.com/photo-1739167378790-836fc651869c?w=1000&h=700&fit=crop&q=75&auto=format",
+                "alt_text": null,
+                "is_primary": true
+            },
+            "color": "olive",
+            "engine": null,
+            "description": "Pensé pour les conducteurs exigeants, ce véhicule combine performance, technologie et élégance. Sa motorisation réactive et son châssis bien équilibré procurent une expérience de conduite agréable en toutes circonstances.\n\nÀ l'intérieur, la finition haut de gamme et les équipements modernes (climatisation automatique bi-zone, caméra de recul, connectivité smartphone) apportent un vrai confort au quotidien.\n\nDisponible dès maintenant, ce véhicule a passé avec succès notre contrôle qualité avant sa mise en ligne.",
+            "description_en": null,
+            "short_description": "Design moderne et polyvalent, à l'aise en ville comme sur route.",
+            "short_description_en": null,
+            "features": [
+                "Caméra de recul",
+                "GPS",
+                "Régulateur de vitesse"
+            ],
+            "video_url": "https://www.youtube.com/watch?v=JyGROfuXggk",
+            "meta_title": null,
+            "meta_title_en": null,
+            "meta_description": null,
+            "meta_description_en": null,
+            "images": [
+                {
+                    "id": 157,
+                    "url": "https://images.unsplash.com/photo-1739167378790-836fc651869c?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": true
+                },
+                {
+                    "id": 158,
+                    "url": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                },
+                {
+                    "id": 159,
+                    "url": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                }
+            ]
+        },
+        {
+            "id": 71,
+            "name": "H9",
+            "name_en": null,
+            "slug": "h9-51952",
+            "year": 2021,
+            "price": 4400000,
+            "compare_price": null,
+            "mileage": 3930,
+            "fuel_type": "essence",
+            "transmission": "manuelle",
+            "seats": 7,
+            "status": "disponible",
+            "is_featured": true,
+            "is_active": true,
+            "brand": {
+                "id": 25,
+                "name": "Haval",
+                "slug": "haval",
+                "logo": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "category": {
+                "id": 23,
+                "name": "SUV",
+                "slug": "suv",
+                "image": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "primary_image": {
+                "id": 160,
+                "url": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=1000&h=700&fit=crop&q=75&auto=format",
+                "alt_text": null,
+                "is_primary": true
+            },
+            "color": "white",
+            "engine": null,
+            "description": "Véhicule familial par excellence, il combine espace, sécurité et technologie. Son coffre généreux et sa modularité intérieure conviennent parfaitement aux familles nombreuses ou aux professionnels ayant besoin d'emporter du matériel.\n\nÉquipé d'une motorisation efficace et sobre, il assure des trajets sereins que ce soit dans le trafic d'Abidjan ou sur route ouverte. La connectivité Bluetooth et le régulateur de vitesse rendent chaque trajet plus agréable.\n\nNos techniciens ont contrôlé l'ensemble des organes mécaniques avant sa mise en ligne pour vous garantir un véhicule fiable.",
+            "description_en": null,
+            "short_description": "Économique à l'usage, sans compromis sur le confort.",
+            "short_description_en": null,
+            "features": [
+                "GPS",
+                "Climatisation",
+                "Régulateur de vitesse"
+            ],
+            "video_url": "https://www.youtube.com/watch?v=JyGROfuXggk",
+            "meta_title": null,
+            "meta_title_en": null,
+            "meta_description": null,
+            "meta_description_en": null,
+            "images": [
+                {
+                    "id": 160,
+                    "url": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": true
+                },
+                {
+                    "id": 161,
+                    "url": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                },
+                {
+                    "id": 162,
+                    "url": "https://images.unsplash.com/photo-1586016413664-864c0dd76f53?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                }
+            ]
+        },
+        {
+            "id": 72,
+            "name": "Tiggo 8 Pro",
+            "name_en": null,
+            "slug": "tiggo-8-pro-75994",
+            "year": 2025,
+            "price": 9000000,
+            "compare_price": null,
+            "mileage": 3937,
+            "fuel_type": "diesel",
+            "transmission": "automatique",
+            "seats": 4,
+            "status": "disponible",
+            "is_featured": true,
+            "is_active": true,
+            "brand": {
+                "id": 25,
+                "name": "Haval",
+                "slug": "haval",
+                "logo": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "category": {
+                "id": 26,
+                "name": "Citadine",
+                "slug": "citadine",
+                "image": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "primary_image": {
+                "id": 163,
+                "url": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1000&h=700&fit=crop&q=75&auto=format",
+                "alt_text": null,
+                "is_primary": true
+            },
+            "color": "yellow",
+            "engine": null,
+            "description": "Pensé pour les conducteurs exigeants, ce véhicule combine performance, technologie et élégance. Sa motorisation réactive et son châssis bien équilibré procurent une expérience de conduite agréable en toutes circonstances.\n\nÀ l'intérieur, la finition haut de gamme et les équipements modernes (climatisation automatique bi-zone, caméra de recul, connectivité smartphone) apportent un vrai confort au quotidien.\n\nDisponible dès maintenant, ce véhicule a passé avec succès notre contrôle qualité avant sa mise en ligne.",
+            "description_en": null,
+            "short_description": "Spacieux et sûr, le compagnon idéal pour les trajets en famille.",
+            "short_description_en": null,
+            "features": [
+                "Régulateur de vitesse",
+                "Caméra de recul",
+                "GPS"
+            ],
+            "video_url": null,
+            "meta_title": null,
+            "meta_title_en": null,
+            "meta_description": null,
+            "meta_description_en": null,
+            "images": [
+                {
+                    "id": 163,
+                    "url": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": true
+                },
+                {
+                    "id": 164,
+                    "url": "https://images.unsplash.com/photo-1586016413664-864c0dd76f53?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                },
+                {
+                    "id": 165,
+                    "url": "https://images.unsplash.com/photo-1756664825749-d481c5a94a57?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                }
+            ]
+        },
+        {
+            "id": 73,
+            "name": "MG3",
+            "name_en": null,
+            "slug": "mg3-66932",
+            "year": 2022,
+            "price": 30000000,
+            "compare_price": null,
+            "mileage": 4550,
+            "fuel_type": "electrique",
+            "transmission": "automatique",
+            "seats": 7,
+            "status": "disponible",
+            "is_featured": true,
+            "is_active": true,
+            "brand": {
+                "id": 25,
+                "name": "Haval",
+                "slug": "haval",
+                "logo": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "category": {
+                "id": 24,
+                "name": "Berline",
+                "slug": "berline",
+                "image": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "primary_image": {
+                "id": 166,
+                "url": "https://images.unsplash.com/photo-1586016413664-864c0dd76f53?w=1000&h=700&fit=crop&q=75&auto=format",
+                "alt_text": null,
+                "is_primary": true
+            },
+            "color": "maroon",
+            "engine": null,
+            "description": "Un choix judicieux pour qui recherche un véhicule économique à l'usage sans sacrifier le confort. Sa consommation raisonnable et son entretien accessible en font une valeur sûre pour un usage quotidien ou professionnel.\n\nL'habitacle, clair et bien agencé, propose des rangements pratiques et une bonne habitabilité arrière, idéale pour les trajets en famille ou entre collègues.\n\nCe véhicule est disponible immédiatement et a été préparé avec soin par notre atelier avant sa mise à disposition.",
+            "description_en": null,
+            "short_description": "Spacieux et sûr, le compagnon idéal pour les trajets en famille.",
+            "short_description_en": null,
+            "features": [
+                "Climatisation",
+                "Bluetooth",
+                "Caméra de recul"
+            ],
+            "video_url": null,
+            "meta_title": null,
+            "meta_title_en": null,
+            "meta_description": null,
+            "meta_description_en": null,
+            "images": [
+                {
+                    "id": 166,
+                    "url": "https://images.unsplash.com/photo-1586016413664-864c0dd76f53?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": true
+                },
+                {
+                    "id": 167,
+                    "url": "https://images.unsplash.com/photo-1756664825749-d481c5a94a57?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                },
+                {
+                    "id": 168,
+                    "url": "https://images.unsplash.com/photo-1739167378790-836fc651869c?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                }
+            ]
+        },
+        {
+            "id": 74,
+            "name": "MG3",
+            "name_en": null,
+            "slug": "mg3-32743",
+            "year": 2023,
+            "price": 41000000,
+            "compare_price": null,
+            "mileage": 3356,
+            "fuel_type": "electrique",
+            "transmission": "automatique",
+            "seats": 2,
+            "status": "disponible",
+            "is_featured": false,
+            "is_active": true,
+            "brand": {
+                "id": 25,
+                "name": "Haval",
+                "slug": "haval",
+                "logo": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "category": {
+                "id": 24,
+                "name": "Berline",
+                "slug": "berline",
+                "image": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "primary_image": {
+                "id": 169,
+                "url": "https://images.unsplash.com/photo-1756664825749-d481c5a94a57?w=1000&h=700&fit=crop&q=75&auto=format",
+                "alt_text": null,
+                "is_primary": true
+            },
+            "color": "green",
+            "engine": null,
+            "description": "Véhicule familial par excellence, il combine espace, sécurité et technologie. Son coffre généreux et sa modularité intérieure conviennent parfaitement aux familles nombreuses ou aux professionnels ayant besoin d'emporter du matériel.\n\nÉquipé d'une motorisation efficace et sobre, il assure des trajets sereins que ce soit dans le trafic d'Abidjan ou sur route ouverte. La connectivité Bluetooth et le régulateur de vitesse rendent chaque trajet plus agréable.\n\nNos techniciens ont contrôlé l'ensemble des organes mécaniques avant sa mise en ligne pour vous garantir un véhicule fiable.",
+            "description_en": null,
+            "short_description": "Confort, fiabilité et technologie moderne pour un usage quotidien serein.",
+            "short_description_en": null,
+            "features": [
+                "Régulateur de vitesse",
+                "Caméra de recul",
+                "Bluetooth"
+            ],
+            "video_url": null,
+            "meta_title": null,
+            "meta_title_en": null,
+            "meta_description": null,
+            "meta_description_en": null,
+            "images": [
+                {
+                    "id": 169,
+                    "url": "https://images.unsplash.com/photo-1756664825749-d481c5a94a57?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": true
+                },
+                {
+                    "id": 170,
+                    "url": "https://images.unsplash.com/photo-1739167378790-836fc651869c?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                },
+                {
+                    "id": 171,
+                    "url": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                }
+            ]
+        },
+        {
+            "id": 75,
+            "name": "Tang",
+            "name_en": null,
+            "slug": "tang-52458",
+            "year": 2026,
+            "price": 26000000,
+            "compare_price": null,
+            "mileage": 4601,
+            "fuel_type": "electrique",
+            "transmission": "automatique",
+            "seats": 4,
+            "status": "disponible",
+            "is_featured": false,
+            "is_active": true,
+            "brand": {
+                "id": 24,
+                "name": "Chery",
+                "slug": "chery",
+                "logo": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "category": {
+                "id": 23,
+                "name": "SUV",
+                "slug": "suv",
+                "image": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "primary_image": {
+                "id": 172,
+                "url": "https://images.unsplash.com/photo-1739167378790-836fc651869c?w=1000&h=700&fit=crop&q=75&auto=format",
+                "alt_text": null,
+                "is_primary": true
+            },
+            "color": "maroon",
+            "engine": null,
+            "description": "Ce modèle séduit par son design moderne et sa polyvalence, aussi à l'aise en ville que sur les grands axes. La position de conduite surélevée offre une excellente visibilité et un sentiment de sécurité renforcé.\n\nL'équipement de série comprend la climatisation, un système multimédia tactile et des aides à la conduite qui facilitent les manœuvres et le stationnement.\n\nComme tous nos véhicules, il a été inspecté avant sa mise en ligne : kilométrage, état général et documents administratifs ont été vérifiés par notre équipe.",
+            "description_en": null,
+            "short_description": "Économique à l'usage, sans compromis sur le confort.",
+            "short_description_en": null,
+            "features": [
+                "Bluetooth",
+                "Régulateur de vitesse",
+                "GPS"
+            ],
+            "video_url": null,
+            "meta_title": null,
+            "meta_title_en": null,
+            "meta_description": null,
+            "meta_description_en": null,
+            "images": [
+                {
+                    "id": 172,
+                    "url": "https://images.unsplash.com/photo-1739167378790-836fc651869c?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": true
+                },
+                {
+                    "id": 173,
+                    "url": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                },
+                {
+                    "id": 174,
+                    "url": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                }
+            ]
+        },
+        {
+            "id": 76,
+            "name": "Tiggo 7 Pro",
+            "name_en": null,
+            "slug": "tiggo-7-pro-99648",
+            "year": 2021,
+            "price": 31000000,
+            "compare_price": null,
+            "mileage": 864,
+            "fuel_type": "essence",
+            "transmission": "automatique",
+            "seats": 5,
+            "status": "disponible",
+            "is_featured": false,
+            "is_active": true,
+            "brand": {
+                "id": 24,
+                "name": "Chery",
+                "slug": "chery",
+                "logo": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "category": {
+                "id": 23,
+                "name": "SUV",
+                "slug": "suv",
+                "image": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "primary_image": {
+                "id": 175,
+                "url": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=1000&h=700&fit=crop&q=75&auto=format",
+                "alt_text": null,
+                "is_primary": true
+            },
+            "color": "yellow",
+            "engine": null,
+            "description": "Ce modèle séduit par son design moderne et sa polyvalence, aussi à l'aise en ville que sur les grands axes. La position de conduite surélevée offre une excellente visibilité et un sentiment de sécurité renforcé.\n\nL'équipement de série comprend la climatisation, un système multimédia tactile et des aides à la conduite qui facilitent les manœuvres et le stationnement.\n\nComme tous nos véhicules, il a été inspecté avant sa mise en ligne : kilométrage, état général et documents administratifs ont été vérifiés par notre équipe.",
+            "description_en": null,
+            "short_description": "Confort, fiabilité et technologie moderne pour un usage quotidien serein.",
+            "short_description_en": null,
+            "features": [
+                "Régulateur de vitesse",
+                "Bluetooth",
+                "Caméra de recul"
+            ],
+            "video_url": null,
+            "meta_title": null,
+            "meta_title_en": null,
+            "meta_description": null,
+            "meta_description_en": null,
+            "images": [
+                {
+                    "id": 175,
+                    "url": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": true
+                },
+                {
+                    "id": 176,
+                    "url": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                },
+                {
+                    "id": 177,
+                    "url": "https://images.unsplash.com/photo-1586016413664-864c0dd76f53?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                }
+            ]
+        },
+        {
+            "id": 77,
+            "name": "Omoda 5",
+            "name_en": null,
+            "slug": "omoda-5-76223",
+            "year": 2021,
+            "price": 14500000,
+            "compare_price": null,
+            "mileage": 1567,
+            "fuel_type": "diesel",
+            "transmission": "manuelle",
+            "seats": 4,
+            "status": "disponible",
+            "is_featured": false,
+            "is_active": true,
+            "brand": {
+                "id": 23,
+                "name": "BYD",
+                "slug": "byd",
+                "logo": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "category": {
+                "id": 24,
+                "name": "Berline",
+                "slug": "berline",
+                "image": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "primary_image": {
+                "id": 178,
+                "url": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1000&h=700&fit=crop&q=75&auto=format",
+                "alt_text": null,
+                "is_primary": true
+            },
+            "color": "aqua",
+            "engine": null,
+            "description": "Pensé pour les conducteurs exigeants, ce véhicule combine performance, technologie et élégance. Sa motorisation réactive et son châssis bien équilibré procurent une expérience de conduite agréable en toutes circonstances.\n\nÀ l'intérieur, la finition haut de gamme et les équipements modernes (climatisation automatique bi-zone, caméra de recul, connectivité smartphone) apportent un vrai confort au quotidien.\n\nDisponible dès maintenant, ce véhicule a passé avec succès notre contrôle qualité avant sa mise en ligne.",
+            "description_en": null,
+            "short_description": "Confort, fiabilité et technologie moderne pour un usage quotidien serein.",
+            "short_description_en": null,
+            "features": [
+                "GPS",
+                "Bluetooth",
+                "Régulateur de vitesse"
+            ],
+            "video_url": null,
+            "meta_title": null,
+            "meta_title_en": null,
+            "meta_description": null,
+            "meta_description_en": null,
+            "images": [
+                {
+                    "id": 178,
+                    "url": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": true
+                },
+                {
+                    "id": 179,
+                    "url": "https://images.unsplash.com/photo-1586016413664-864c0dd76f53?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                },
+                {
+                    "id": 180,
+                    "url": "https://images.unsplash.com/photo-1756664825749-d481c5a94a57?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                }
+            ]
+        },
+        {
+            "id": 78,
+            "name": "H6",
+            "name_en": null,
+            "slug": "h6-83274",
+            "year": 2023,
+            "price": 39500000,
+            "compare_price": null,
+            "mileage": 239,
+            "fuel_type": "electrique",
+            "transmission": "manuelle",
+            "seats": 5,
+            "status": "disponible",
+            "is_featured": false,
+            "is_active": true,
+            "brand": {
+                "id": 26,
+                "name": "MG",
+                "slug": "mg",
+                "logo": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "category": {
+                "id": 23,
+                "name": "SUV",
+                "slug": "suv",
+                "image": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "primary_image": {
+                "id": 181,
+                "url": "https://images.unsplash.com/photo-1586016413664-864c0dd76f53?w=1000&h=700&fit=crop&q=75&auto=format",
+                "alt_text": null,
+                "is_primary": true
+            },
+            "color": "white",
+            "engine": null,
+            "description": "Ce modèle séduit par son design moderne et sa polyvalence, aussi à l'aise en ville que sur les grands axes. La position de conduite surélevée offre une excellente visibilité et un sentiment de sécurité renforcé.\n\nL'équipement de série comprend la climatisation, un système multimédia tactile et des aides à la conduite qui facilitent les manœuvres et le stationnement.\n\nComme tous nos véhicules, il a été inspecté avant sa mise en ligne : kilométrage, état général et documents administratifs ont été vérifiés par notre équipe.",
+            "description_en": null,
+            "short_description": "Robuste et économique, parfaitement adapté aux routes ivoiriennes.",
+            "short_description_en": null,
+            "features": [
+                "Bluetooth",
+                "Caméra de recul",
+                "Climatisation"
+            ],
+            "video_url": null,
+            "meta_title": null,
+            "meta_title_en": null,
+            "meta_description": null,
+            "meta_description_en": null,
+            "images": [
+                {
+                    "id": 181,
+                    "url": "https://images.unsplash.com/photo-1586016413664-864c0dd76f53?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": true
+                },
+                {
+                    "id": 182,
+                    "url": "https://images.unsplash.com/photo-1756664825749-d481c5a94a57?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                },
+                {
+                    "id": 183,
+                    "url": "https://images.unsplash.com/photo-1739167378790-836fc651869c?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                }
+            ]
+        },
+        {
+            "id": 79,
+            "name": "HS",
+            "name_en": null,
+            "slug": "hs-32452",
+            "year": 2026,
+            "price": 19000000,
+            "compare_price": null,
+            "mileage": 323,
+            "fuel_type": "essence",
+            "transmission": "manuelle",
+            "seats": 4,
+            "status": "disponible",
+            "is_featured": false,
+            "is_active": true,
+            "brand": {
+                "id": 25,
+                "name": "Haval",
+                "slug": "haval",
+                "logo": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "category": {
+                "id": 23,
+                "name": "SUV",
+                "slug": "suv",
+                "image": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "primary_image": {
+                "id": 184,
+                "url": "https://images.unsplash.com/photo-1756664825749-d481c5a94a57?w=1000&h=700&fit=crop&q=75&auto=format",
+                "alt_text": null,
+                "is_primary": true
+            },
+            "color": "lime",
+            "engine": null,
+            "description": "Un modèle apprécié pour son excellent rapport qualité-prix et sa robustesse à toute épreuve, particulièrement adapté aux routes ivoiriennes. Sa garde au sol confortable et sa suspension bien calibrée en font un compagnon fiable au quotidien.\n\nÀ bord, on retrouve une finition soignée avec des matériaux de qualité, une bonne insonorisation et des équipements de sécurité complets (ABS, airbags, aide au freinage).\n\nCe véhicule a fait l'objet d'un contrôle technique complet avant sa mise en vente : moteur, freinage, climatisation et carrosserie ont tous été vérifiés.",
+            "description_en": null,
+            "short_description": "Économique à l'usage, sans compromis sur le confort.",
+            "short_description_en": null,
+            "features": [
+                "Régulateur de vitesse",
+                "GPS",
+                "Climatisation"
+            ],
+            "video_url": null,
+            "meta_title": null,
+            "meta_title_en": null,
+            "meta_description": null,
+            "meta_description_en": null,
+            "images": [
+                {
+                    "id": 184,
+                    "url": "https://images.unsplash.com/photo-1756664825749-d481c5a94a57?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": true
+                },
+                {
+                    "id": 185,
+                    "url": "https://images.unsplash.com/photo-1739167378790-836fc651869c?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                },
+                {
+                    "id": 186,
+                    "url": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                }
+            ]
+        },
+        {
+            "id": 80,
+            "name": "RX5",
+            "name_en": null,
+            "slug": "rx5-25945",
+            "year": 2024,
+            "price": 6500000,
+            "compare_price": null,
+            "mileage": 240,
+            "fuel_type": "essence",
+            "transmission": "automatique",
+            "seats": 5,
+            "status": "disponible",
+            "is_featured": false,
+            "is_active": true,
+            "brand": {
+                "id": 26,
+                "name": "MG",
+                "slug": "mg",
+                "logo": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "category": {
+                "id": 24,
+                "name": "Berline",
+                "slug": "berline",
+                "image": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "primary_image": {
+                "id": 187,
+                "url": "https://images.unsplash.com/photo-1739167378790-836fc651869c?w=1000&h=700&fit=crop&q=75&auto=format",
+                "alt_text": null,
+                "is_primary": true
+            },
+            "color": "maroon",
+            "engine": null,
+            "description": "Un modèle apprécié pour son excellent rapport qualité-prix et sa robustesse à toute épreuve, particulièrement adapté aux routes ivoiriennes. Sa garde au sol confortable et sa suspension bien calibrée en font un compagnon fiable au quotidien.\n\nÀ bord, on retrouve une finition soignée avec des matériaux de qualité, une bonne insonorisation et des équipements de sécurité complets (ABS, airbags, aide au freinage).\n\nCe véhicule a fait l'objet d'un contrôle technique complet avant sa mise en vente : moteur, freinage, climatisation et carrosserie ont tous été vérifiés.",
+            "description_en": null,
+            "short_description": "Robuste et économique, parfaitement adapté aux routes ivoiriennes.",
+            "short_description_en": null,
+            "features": [
+                "Caméra de recul",
+                "Climatisation",
+                "GPS"
+            ],
+            "video_url": null,
+            "meta_title": null,
+            "meta_title_en": null,
+            "meta_description": null,
+            "meta_description_en": null,
+            "images": [
+                {
+                    "id": 187,
+                    "url": "https://images.unsplash.com/photo-1739167378790-836fc651869c?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": true
+                },
+                {
+                    "id": 188,
+                    "url": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                },
+                {
+                    "id": 189,
+                    "url": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                }
+            ]
+        },
+        {
+            "id": 81,
+            "name": "Seal",
+            "name_en": null,
+            "slug": "seal-91929",
+            "year": 2021,
+            "price": 43000000,
+            "compare_price": null,
+            "mileage": 434,
+            "fuel_type": "essence",
+            "transmission": "manuelle",
+            "seats": 5,
+            "status": "disponible",
+            "is_featured": false,
+            "is_active": true,
+            "brand": {
+                "id": 26,
+                "name": "MG",
+                "slug": "mg",
+                "logo": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "category": {
+                "id": 25,
+                "name": "Pick-up",
+                "slug": "pick-up",
+                "image": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "primary_image": {
+                "id": 190,
+                "url": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=1000&h=700&fit=crop&q=75&auto=format",
+                "alt_text": null,
+                "is_primary": true
+            },
+            "color": "navy",
+            "engine": null,
+            "description": "Ce véhicule allie confort, fiabilité et technologie moderne. Idéal pour un usage quotidien en ville comme pour les longs trajets, il offre une bonne tenue de route et une consommation maîtrisée.\n\nL'intérieur spacieux et bien fini propose des équipements modernes : climatisation automatique, écran multimédia et caméra de recul, pour un confort de conduite optimal à Abidjan comme à l'intérieur du pays.\n\nEntretenu selon les recommandations du constructeur et vérifié par notre équipe avant sa mise en ligne, il est prêt à prendre la route dès son acquisition.",
+            "description_en": null,
+            "short_description": "Économique à l'usage, sans compromis sur le confort.",
+            "short_description_en": null,
+            "features": [
+                "Caméra de recul",
+                "GPS",
+                "Bluetooth"
+            ],
+            "video_url": null,
+            "meta_title": null,
+            "meta_title_en": null,
+            "meta_description": null,
+            "meta_description_en": null,
+            "images": [
+                {
+                    "id": 190,
+                    "url": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": true
+                },
+                {
+                    "id": 191,
+                    "url": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                },
+                {
+                    "id": 192,
+                    "url": "https://images.unsplash.com/photo-1586016413664-864c0dd76f53?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                }
+            ]
+        },
+        {
+            "id": 82,
+            "name": "Omoda 5",
+            "name_en": null,
+            "slug": "omoda-5-64628",
+            "year": 2021,
+            "price": 19000000,
+            "compare_price": null,
+            "mileage": 2830,
+            "fuel_type": "diesel",
+            "transmission": "automatique",
+            "seats": 2,
+            "status": "disponible",
+            "is_featured": false,
+            "is_active": true,
+            "brand": {
+                "id": 23,
+                "name": "BYD",
+                "slug": "byd",
+                "logo": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "category": {
+                "id": 26,
+                "name": "Citadine",
+                "slug": "citadine",
+                "image": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "primary_image": {
+                "id": 193,
+                "url": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1000&h=700&fit=crop&q=75&auto=format",
+                "alt_text": null,
+                "is_primary": true
+            },
+            "color": "white",
+            "engine": null,
+            "description": "Pensé pour les conducteurs exigeants, ce véhicule combine performance, technologie et élégance. Sa motorisation réactive et son châssis bien équilibré procurent une expérience de conduite agréable en toutes circonstances.\n\nÀ l'intérieur, la finition haut de gamme et les équipements modernes (climatisation automatique bi-zone, caméra de recul, connectivité smartphone) apportent un vrai confort au quotidien.\n\nDisponible dès maintenant, ce véhicule a passé avec succès notre contrôle qualité avant sa mise en ligne.",
+            "description_en": null,
+            "short_description": "Économique à l'usage, sans compromis sur le confort.",
+            "short_description_en": null,
+            "features": [
+                "GPS",
+                "Bluetooth",
+                "Caméra de recul"
+            ],
+            "video_url": null,
+            "meta_title": null,
+            "meta_title_en": null,
+            "meta_description": null,
+            "meta_description_en": null,
+            "images": [
+                {
+                    "id": 193,
+                    "url": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": true
+                },
+                {
+                    "id": 194,
+                    "url": "https://images.unsplash.com/photo-1586016413664-864c0dd76f53?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                },
+                {
+                    "id": 195,
+                    "url": "https://images.unsplash.com/photo-1756664825749-d481c5a94a57?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                }
+            ]
+        },
+        {
+            "id": 83,
+            "name": "ZS",
+            "name_en": null,
+            "slug": "zs-9838",
+            "year": 2020,
+            "price": 37000000,
+            "compare_price": null,
+            "mileage": 290,
+            "fuel_type": "electrique",
+            "transmission": "automatique",
+            "seats": 4,
+            "status": "disponible",
+            "is_featured": false,
+            "is_active": true,
+            "brand": {
+                "id": 23,
+                "name": "BYD",
+                "slug": "byd",
+                "logo": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "category": {
+                "id": 26,
+                "name": "Citadine",
+                "slug": "citadine",
+                "image": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "primary_image": {
+                "id": 196,
+                "url": "https://images.unsplash.com/photo-1586016413664-864c0dd76f53?w=1000&h=700&fit=crop&q=75&auto=format",
+                "alt_text": null,
+                "is_primary": true
+            },
+            "color": "yellow",
+            "engine": null,
+            "description": "Ce véhicule allie confort, fiabilité et technologie moderne. Idéal pour un usage quotidien en ville comme pour les longs trajets, il offre une bonne tenue de route et une consommation maîtrisée.\n\nL'intérieur spacieux et bien fini propose des équipements modernes : climatisation automatique, écran multimédia et caméra de recul, pour un confort de conduite optimal à Abidjan comme à l'intérieur du pays.\n\nEntretenu selon les recommandations du constructeur et vérifié par notre équipe avant sa mise en ligne, il est prêt à prendre la route dès son acquisition.",
+            "description_en": null,
+            "short_description": "Économique à l'usage, sans compromis sur le confort.",
+            "short_description_en": null,
+            "features": [
+                "GPS",
+                "Régulateur de vitesse",
+                "Bluetooth"
+            ],
+            "video_url": null,
+            "meta_title": null,
+            "meta_title_en": null,
+            "meta_description": null,
+            "meta_description_en": null,
+            "images": [
+                {
+                    "id": 196,
+                    "url": "https://images.unsplash.com/photo-1586016413664-864c0dd76f53?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": true
+                },
+                {
+                    "id": 197,
+                    "url": "https://images.unsplash.com/photo-1756664825749-d481c5a94a57?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                },
+                {
+                    "id": 198,
+                    "url": "https://images.unsplash.com/photo-1739167378790-836fc651869c?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                }
+            ]
+        },
+        {
+            "id": 84,
+            "name": "Dargo",
+            "name_en": null,
+            "slug": "dargo-49896",
+            "year": 2022,
+            "price": 16700000,
+            "compare_price": null,
+            "mileage": 2828,
+            "fuel_type": "hybride",
+            "transmission": "automatique",
+            "seats": 2,
+            "status": "disponible",
+            "is_featured": false,
+            "is_active": true,
+            "brand": {
+                "id": 23,
+                "name": "BYD",
+                "slug": "byd",
+                "logo": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "category": {
+                "id": 26,
+                "name": "Citadine",
+                "slug": "citadine",
+                "image": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "primary_image": {
+                "id": 199,
+                "url": "https://images.unsplash.com/photo-1756664825749-d481c5a94a57?w=1000&h=700&fit=crop&q=75&auto=format",
+                "alt_text": null,
+                "is_primary": true
+            },
+            "color": "navy",
+            "engine": null,
+            "description": "Véhicule familial par excellence, il combine espace, sécurité et technologie. Son coffre généreux et sa modularité intérieure conviennent parfaitement aux familles nombreuses ou aux professionnels ayant besoin d'emporter du matériel.\n\nÉquipé d'une motorisation efficace et sobre, il assure des trajets sereins que ce soit dans le trafic d'Abidjan ou sur route ouverte. La connectivité Bluetooth et le régulateur de vitesse rendent chaque trajet plus agréable.\n\nNos techniciens ont contrôlé l'ensemble des organes mécaniques avant sa mise en ligne pour vous garantir un véhicule fiable.",
+            "description_en": null,
+            "short_description": "Économique à l'usage, sans compromis sur le confort.",
+            "short_description_en": null,
+            "features": [
+                "Climatisation",
+                "Bluetooth",
+                "Régulateur de vitesse"
+            ],
+            "video_url": null,
+            "meta_title": null,
+            "meta_title_en": null,
+            "meta_description": null,
+            "meta_description_en": null,
+            "images": [
+                {
+                    "id": 199,
+                    "url": "https://images.unsplash.com/photo-1756664825749-d481c5a94a57?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": true
+                },
+                {
+                    "id": 200,
+                    "url": "https://images.unsplash.com/photo-1739167378790-836fc651869c?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                },
+                {
+                    "id": 201,
+                    "url": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                }
+            ]
+        },
+        {
+            "id": 85,
+            "name": "H9",
+            "name_en": null,
+            "slug": "h9-38177",
+            "year": 2020,
+            "price": 6000000,
+            "compare_price": null,
+            "mileage": 3365,
+            "fuel_type": "essence",
+            "transmission": "automatique",
+            "seats": 7,
+            "status": "disponible",
+            "is_featured": false,
+            "is_active": true,
+            "brand": {
+                "id": 24,
+                "name": "Chery",
+                "slug": "chery",
+                "logo": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "category": {
+                "id": 25,
+                "name": "Pick-up",
+                "slug": "pick-up",
+                "image": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "primary_image": {
+                "id": 202,
+                "url": "https://images.unsplash.com/photo-1739167378790-836fc651869c?w=1000&h=700&fit=crop&q=75&auto=format",
+                "alt_text": null,
+                "is_primary": true
+            },
+            "color": "silver",
+            "engine": null,
+            "description": "Un choix judicieux pour qui recherche un véhicule économique à l'usage sans sacrifier le confort. Sa consommation raisonnable et son entretien accessible en font une valeur sûre pour un usage quotidien ou professionnel.\n\nL'habitacle, clair et bien agencé, propose des rangements pratiques et une bonne habitabilité arrière, idéale pour les trajets en famille ou entre collègues.\n\nCe véhicule est disponible immédiatement et a été préparé avec soin par notre atelier avant sa mise à disposition.",
+            "description_en": null,
+            "short_description": "Spacieux et sûr, le compagnon idéal pour les trajets en famille.",
+            "short_description_en": null,
+            "features": [
+                "Bluetooth",
+                "GPS",
+                "Caméra de recul"
+            ],
+            "video_url": null,
+            "meta_title": null,
+            "meta_title_en": null,
+            "meta_description": null,
+            "meta_description_en": null,
+            "images": [
+                {
+                    "id": 202,
+                    "url": "https://images.unsplash.com/photo-1739167378790-836fc651869c?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": true
+                },
+                {
+                    "id": 203,
+                    "url": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                },
+                {
+                    "id": 204,
+                    "url": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                }
+            ]
+        },
+        {
+            "id": 86,
+            "name": "Tang",
+            "name_en": null,
+            "slug": "tang-82672",
+            "year": 2021,
+            "price": 34900000,
+            "compare_price": null,
+            "mileage": 2816,
+            "fuel_type": "diesel",
+            "transmission": "automatique",
+            "seats": 2,
+            "status": "disponible",
+            "is_featured": false,
+            "is_active": true,
+            "brand": {
+                "id": 23,
+                "name": "BYD",
+                "slug": "byd",
+                "logo": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "category": {
+                "id": 24,
+                "name": "Berline",
+                "slug": "berline",
+                "image": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "primary_image": {
+                "id": 205,
+                "url": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=1000&h=700&fit=crop&q=75&auto=format",
+                "alt_text": null,
+                "is_primary": true
+            },
+            "color": "purple",
+            "engine": null,
+            "description": "Un modèle apprécié pour son excellent rapport qualité-prix et sa robustesse à toute épreuve, particulièrement adapté aux routes ivoiriennes. Sa garde au sol confortable et sa suspension bien calibrée en font un compagnon fiable au quotidien.\n\nÀ bord, on retrouve une finition soignée avec des matériaux de qualité, une bonne insonorisation et des équipements de sécurité complets (ABS, airbags, aide au freinage).\n\nCe véhicule a fait l'objet d'un contrôle technique complet avant sa mise en vente : moteur, freinage, climatisation et carrosserie ont tous été vérifiés.",
+            "description_en": null,
+            "short_description": "Confort, fiabilité et technologie moderne pour un usage quotidien serein.",
+            "short_description_en": null,
+            "features": [
+                "Régulateur de vitesse",
+                "Climatisation",
+                "GPS"
+            ],
+            "video_url": null,
+            "meta_title": null,
+            "meta_title_en": null,
+            "meta_description": null,
+            "meta_description_en": null,
+            "images": [
+                {
+                    "id": 205,
+                    "url": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": true
+                },
+                {
+                    "id": 206,
+                    "url": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                },
+                {
+                    "id": 207,
+                    "url": "https://images.unsplash.com/photo-1586016413664-864c0dd76f53?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                }
+            ]
+        },
+        {
+            "id": 87,
+            "name": "H9",
+            "name_en": null,
+            "slug": "h9-38451",
+            "year": 2023,
+            "price": 23200000,
+            "compare_price": null,
+            "mileage": 74,
+            "fuel_type": "essence",
+            "transmission": "manuelle",
+            "seats": 4,
+            "status": "disponible",
+            "is_featured": false,
+            "is_active": true,
+            "brand": {
+                "id": 25,
+                "name": "Haval",
+                "slug": "haval",
+                "logo": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "category": {
+                "id": 23,
+                "name": "SUV",
+                "slug": "suv",
+                "image": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "primary_image": {
+                "id": 208,
+                "url": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1000&h=700&fit=crop&q=75&auto=format",
+                "alt_text": null,
+                "is_primary": true
+            },
+            "color": "olive",
+            "engine": null,
+            "description": "Un choix judicieux pour qui recherche un véhicule économique à l'usage sans sacrifier le confort. Sa consommation raisonnable et son entretien accessible en font une valeur sûre pour un usage quotidien ou professionnel.\n\nL'habitacle, clair et bien agencé, propose des rangements pratiques et une bonne habitabilité arrière, idéale pour les trajets en famille ou entre collègues.\n\nCe véhicule est disponible immédiatement et a été préparé avec soin par notre atelier avant sa mise à disposition.",
+            "description_en": null,
+            "short_description": "Performance et élégance pour les conducteurs exigeants.",
+            "short_description_en": null,
+            "features": [
+                "Climatisation",
+                "Bluetooth",
+                "Régulateur de vitesse"
+            ],
+            "video_url": null,
+            "meta_title": null,
+            "meta_title_en": null,
+            "meta_description": null,
+            "meta_description_en": null,
+            "images": [
+                {
+                    "id": 208,
+                    "url": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": true
+                },
+                {
+                    "id": 209,
+                    "url": "https://images.unsplash.com/photo-1586016413664-864c0dd76f53?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                },
+                {
+                    "id": 210,
+                    "url": "https://images.unsplash.com/photo-1756664825749-d481c5a94a57?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                }
+            ]
+        },
+        {
+            "id": 88,
+            "name": "Arrizo 6",
+            "name_en": null,
+            "slug": "arrizo-6-74684",
+            "year": 2021,
+            "price": 24600000,
+            "compare_price": null,
+            "mileage": 2237,
+            "fuel_type": "diesel",
+            "transmission": "automatique",
+            "seats": 7,
+            "status": "disponible",
+            "is_featured": false,
+            "is_active": true,
+            "brand": {
+                "id": 23,
+                "name": "BYD",
+                "slug": "byd",
+                "logo": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "category": {
+                "id": 24,
+                "name": "Berline",
+                "slug": "berline",
+                "image": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "primary_image": {
+                "id": 211,
+                "url": "https://images.unsplash.com/photo-1586016413664-864c0dd76f53?w=1000&h=700&fit=crop&q=75&auto=format",
+                "alt_text": null,
+                "is_primary": true
+            },
+            "color": "blue",
+            "engine": null,
+            "description": "Véhicule familial par excellence, il combine espace, sécurité et technologie. Son coffre généreux et sa modularité intérieure conviennent parfaitement aux familles nombreuses ou aux professionnels ayant besoin d'emporter du matériel.\n\nÉquipé d'une motorisation efficace et sobre, il assure des trajets sereins que ce soit dans le trafic d'Abidjan ou sur route ouverte. La connectivité Bluetooth et le régulateur de vitesse rendent chaque trajet plus agréable.\n\nNos techniciens ont contrôlé l'ensemble des organes mécaniques avant sa mise en ligne pour vous garantir un véhicule fiable.",
+            "description_en": null,
+            "short_description": "Performance et élégance pour les conducteurs exigeants.",
+            "short_description_en": null,
+            "features": [
+                "Climatisation",
+                "Caméra de recul",
+                "Bluetooth"
+            ],
+            "video_url": null,
+            "meta_title": null,
+            "meta_title_en": null,
+            "meta_description": null,
+            "meta_description_en": null,
+            "images": [
+                {
+                    "id": 211,
+                    "url": "https://images.unsplash.com/photo-1586016413664-864c0dd76f53?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": true
+                },
+                {
+                    "id": 212,
+                    "url": "https://images.unsplash.com/photo-1756664825749-d481c5a94a57?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                },
+                {
+                    "id": 213,
+                    "url": "https://images.unsplash.com/photo-1739167378790-836fc651869c?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                }
+            ]
+        },
+        {
+            "id": 89,
+            "name": "RX5",
+            "name_en": null,
+            "slug": "rx5-17827",
+            "year": 2025,
+            "price": 39000000,
+            "compare_price": null,
+            "mileage": 2496,
+            "fuel_type": "diesel",
+            "transmission": "automatique",
+            "seats": 5,
+            "status": "disponible",
+            "is_featured": false,
+            "is_active": true,
+            "brand": {
+                "id": 26,
+                "name": "MG",
+                "slug": "mg",
+                "logo": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "category": {
+                "id": 23,
+                "name": "SUV",
+                "slug": "suv",
+                "image": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "primary_image": {
+                "id": 214,
+                "url": "https://images.unsplash.com/photo-1756664825749-d481c5a94a57?w=1000&h=700&fit=crop&q=75&auto=format",
+                "alt_text": null,
+                "is_primary": true
+            },
+            "color": "black",
+            "engine": null,
+            "description": "Ce véhicule allie confort, fiabilité et technologie moderne. Idéal pour un usage quotidien en ville comme pour les longs trajets, il offre une bonne tenue de route et une consommation maîtrisée.\n\nL'intérieur spacieux et bien fini propose des équipements modernes : climatisation automatique, écran multimédia et caméra de recul, pour un confort de conduite optimal à Abidjan comme à l'intérieur du pays.\n\nEntretenu selon les recommandations du constructeur et vérifié par notre équipe avant sa mise en ligne, il est prêt à prendre la route dès son acquisition.",
+            "description_en": null,
+            "short_description": "Confort, fiabilité et technologie moderne pour un usage quotidien serein.",
+            "short_description_en": null,
+            "features": [
+                "Régulateur de vitesse",
+                "Climatisation",
+                "GPS"
+            ],
+            "video_url": null,
+            "meta_title": null,
+            "meta_title_en": null,
+            "meta_description": null,
+            "meta_description_en": null,
+            "images": [
+                {
+                    "id": 214,
+                    "url": "https://images.unsplash.com/photo-1756664825749-d481c5a94a57?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": true
+                },
+                {
+                    "id": 215,
+                    "url": "https://images.unsplash.com/photo-1739167378790-836fc651869c?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                },
+                {
+                    "id": 216,
+                    "url": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                }
+            ]
+        }
+    ],
+    "rentals": [
+        {
+            "id": 50,
+            "name": "Seal",
+            "name_en": null,
+            "slug": "seal-84853",
+            "year": 2025,
+            "fuel_type": "hybride",
+            "transmission": "manuelle",
+            "seats": 7,
+            "price_per_day": 81412,
+            "price_per_week": 488472,
+            "price_per_month": 2035300,
+            "is_featured": true,
+            "is_active": true,
+            "brand": {
+                "id": 26,
+                "name": "MG",
+                "slug": "mg",
+                "logo": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "category": {
+                "id": 23,
+                "name": "SUV",
+                "slug": "suv",
+                "image": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "primary_image": {
+                "id": 113,
+                "url": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1000&h=700&fit=crop&q=75&auto=format",
+                "alt_text": null,
+                "is_primary": true
+            },
+            "color": "maroon",
+            "deposit_amount": 244236,
+            "min_rental_days": 1,
+            "max_rental_days": 90,
+            "requires_driver_license": true,
+            "min_age": 21,
+            "included_km_per_day": 200,
+            "extra_km_price": 150,
+            "description": "Un choix judicieux pour qui recherche un véhicule économique à l'usage sans sacrifier le confort. Sa consommation raisonnable et son entretien accessible en font une valeur sûre pour un usage quotidien ou professionnel.\n\nL'habitacle, clair et bien agencé, propose des rangements pratiques et une bonne habitabilité arrière, idéale pour les trajets en famille ou entre collègues.\n\nCe véhicule est disponible immédiatement et a été préparé avec soin par notre atelier avant sa mise à disposition.",
+            "description_en": null,
+            "short_description": "Robuste et économique, parfaitement adapté aux routes ivoiriennes.",
+            "short_description_en": null,
+            "features": [
+                "GPS",
+                "Régulateur de vitesse",
+                "Bluetooth"
+            ],
+            "video_url": "https://www.youtube.com/watch?v=JyGROfuXggk",
+            "conditions": null,
+            "meta_title": null,
+            "meta_title_en": null,
+            "meta_description": null,
+            "meta_description_en": null,
+            "images": [
+                {
+                    "id": 113,
+                    "url": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": true
+                },
+                {
+                    "id": 114,
+                    "url": "https://images.unsplash.com/photo-1586016413664-864c0dd76f53?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                },
+                {
+                    "id": 115,
+                    "url": "https://images.unsplash.com/photo-1756664825749-d481c5a94a57?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                }
+            ]
+        },
+        {
+            "id": 51,
+            "name": "H6",
+            "name_en": null,
+            "slug": "h6-40358",
+            "year": 2022,
+            "fuel_type": "essence",
+            "transmission": "manuelle",
+            "seats": 7,
+            "price_per_day": 61999,
+            "price_per_week": 371994,
+            "price_per_month": 1549975,
+            "is_featured": true,
+            "is_active": true,
+            "brand": {
+                "id": 25,
+                "name": "Haval",
+                "slug": "haval",
+                "logo": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "category": {
+                "id": 25,
+                "name": "Pick-up",
+                "slug": "pick-up",
+                "image": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "primary_image": {
+                "id": 116,
+                "url": "https://images.unsplash.com/photo-1586016413664-864c0dd76f53?w=1000&h=700&fit=crop&q=75&auto=format",
+                "alt_text": null,
+                "is_primary": true
+            },
+            "color": "white",
+            "deposit_amount": 185997,
+            "min_rental_days": 1,
+            "max_rental_days": 90,
+            "requires_driver_license": true,
+            "min_age": 21,
+            "included_km_per_day": 200,
+            "extra_km_price": 150,
+            "description": "Véhicule familial par excellence, il combine espace, sécurité et technologie. Son coffre généreux et sa modularité intérieure conviennent parfaitement aux familles nombreuses ou aux professionnels ayant besoin d'emporter du matériel.\n\nÉquipé d'une motorisation efficace et sobre, il assure des trajets sereins que ce soit dans le trafic d'Abidjan ou sur route ouverte. La connectivité Bluetooth et le régulateur de vitesse rendent chaque trajet plus agréable.\n\nNos techniciens ont contrôlé l'ensemble des organes mécaniques avant sa mise en ligne pour vous garantir un véhicule fiable.",
+            "description_en": null,
+            "short_description": "Performance et élégance pour les conducteurs exigeants.",
+            "short_description_en": null,
+            "features": [
+                "Bluetooth",
+                "Climatisation",
+                "Régulateur de vitesse"
+            ],
+            "video_url": "https://www.youtube.com/watch?v=JyGROfuXggk",
+            "conditions": null,
+            "meta_title": null,
+            "meta_title_en": null,
+            "meta_description": null,
+            "meta_description_en": null,
+            "images": [
+                {
+                    "id": 116,
+                    "url": "https://images.unsplash.com/photo-1586016413664-864c0dd76f53?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": true
+                },
+                {
+                    "id": 117,
+                    "url": "https://images.unsplash.com/photo-1756664825749-d481c5a94a57?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                },
+                {
+                    "id": 118,
+                    "url": "https://images.unsplash.com/photo-1739167378790-836fc651869c?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                }
+            ]
+        },
+        {
+            "id": 52,
+            "name": "Song Plus",
+            "name_en": null,
+            "slug": "song-plus-84687",
+            "year": 2026,
+            "fuel_type": "electrique",
+            "transmission": "automatique",
+            "seats": 4,
+            "price_per_day": 35897,
+            "price_per_week": 215382,
+            "price_per_month": 897425,
+            "is_featured": true,
+            "is_active": true,
+            "brand": {
+                "id": 26,
+                "name": "MG",
+                "slug": "mg",
+                "logo": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "category": {
+                "id": 24,
+                "name": "Berline",
+                "slug": "berline",
+                "image": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "primary_image": {
+                "id": 119,
+                "url": "https://images.unsplash.com/photo-1756664825749-d481c5a94a57?w=1000&h=700&fit=crop&q=75&auto=format",
+                "alt_text": null,
+                "is_primary": true
+            },
+            "color": "maroon",
+            "deposit_amount": 107691,
+            "min_rental_days": 1,
+            "max_rental_days": 90,
+            "requires_driver_license": true,
+            "min_age": 21,
+            "included_km_per_day": 200,
+            "extra_km_price": 150,
+            "description": "Ce véhicule allie confort, fiabilité et technologie moderne. Idéal pour un usage quotidien en ville comme pour les longs trajets, il offre une bonne tenue de route et une consommation maîtrisée.\n\nL'intérieur spacieux et bien fini propose des équipements modernes : climatisation automatique, écran multimédia et caméra de recul, pour un confort de conduite optimal à Abidjan comme à l'intérieur du pays.\n\nEntretenu selon les recommandations du constructeur et vérifié par notre équipe avant sa mise en ligne, il est prêt à prendre la route dès son acquisition.",
+            "description_en": null,
+            "short_description": "Spacieux et sûr, le compagnon idéal pour les trajets en famille.",
+            "short_description_en": null,
+            "features": [
+                "Climatisation",
+                "GPS",
+                "Régulateur de vitesse"
+            ],
+            "video_url": null,
+            "conditions": null,
+            "meta_title": null,
+            "meta_title_en": null,
+            "meta_description": null,
+            "meta_description_en": null,
+            "images": [
+                {
+                    "id": 119,
+                    "url": "https://images.unsplash.com/photo-1756664825749-d481c5a94a57?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": true
+                },
+                {
+                    "id": 120,
+                    "url": "https://images.unsplash.com/photo-1739167378790-836fc651869c?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                },
+                {
+                    "id": 121,
+                    "url": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                }
+            ]
+        },
+        {
+            "id": 53,
+            "name": "Arrizo 6",
+            "name_en": null,
+            "slug": "arrizo-6-7167",
+            "year": 2022,
+            "fuel_type": "diesel",
+            "transmission": "automatique",
+            "seats": 5,
+            "price_per_day": 79512,
+            "price_per_week": 477072,
+            "price_per_month": 1987800,
+            "is_featured": false,
+            "is_active": true,
+            "brand": {
+                "id": 26,
+                "name": "MG",
+                "slug": "mg",
+                "logo": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "category": {
+                "id": 23,
+                "name": "SUV",
+                "slug": "suv",
+                "image": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "primary_image": {
+                "id": 122,
+                "url": "https://images.unsplash.com/photo-1739167378790-836fc651869c?w=1000&h=700&fit=crop&q=75&auto=format",
+                "alt_text": null,
+                "is_primary": true
+            },
+            "color": "maroon",
+            "deposit_amount": 238536,
+            "min_rental_days": 1,
+            "max_rental_days": 90,
+            "requires_driver_license": true,
+            "min_age": 21,
+            "included_km_per_day": 200,
+            "extra_km_price": 150,
+            "description": "Véhicule familial par excellence, il combine espace, sécurité et technologie. Son coffre généreux et sa modularité intérieure conviennent parfaitement aux familles nombreuses ou aux professionnels ayant besoin d'emporter du matériel.\n\nÉquipé d'une motorisation efficace et sobre, il assure des trajets sereins que ce soit dans le trafic d'Abidjan ou sur route ouverte. La connectivité Bluetooth et le régulateur de vitesse rendent chaque trajet plus agréable.\n\nNos techniciens ont contrôlé l'ensemble des organes mécaniques avant sa mise en ligne pour vous garantir un véhicule fiable.",
+            "description_en": null,
+            "short_description": "Performance et élégance pour les conducteurs exigeants.",
+            "short_description_en": null,
+            "features": [
+                "Régulateur de vitesse",
+                "GPS",
+                "Bluetooth"
+            ],
+            "video_url": null,
+            "conditions": null,
+            "meta_title": null,
+            "meta_title_en": null,
+            "meta_description": null,
+            "meta_description_en": null,
+            "images": [
+                {
+                    "id": 122,
+                    "url": "https://images.unsplash.com/photo-1739167378790-836fc651869c?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": true
+                },
+                {
+                    "id": 123,
+                    "url": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                },
+                {
+                    "id": 124,
+                    "url": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                }
+            ]
+        },
+        {
+            "id": 54,
+            "name": "Song Plus",
+            "name_en": null,
+            "slug": "song-plus-72844",
+            "year": 2025,
+            "fuel_type": "hybride",
+            "transmission": "manuelle",
+            "seats": 4,
+            "price_per_day": 78383,
+            "price_per_week": 470298,
+            "price_per_month": 1959575,
+            "is_featured": false,
+            "is_active": true,
+            "brand": {
+                "id": 25,
+                "name": "Haval",
+                "slug": "haval",
+                "logo": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "category": {
+                "id": 24,
+                "name": "Berline",
+                "slug": "berline",
+                "image": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "primary_image": {
+                "id": 125,
+                "url": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=1000&h=700&fit=crop&q=75&auto=format",
+                "alt_text": null,
+                "is_primary": true
+            },
+            "color": "lime",
+            "deposit_amount": 235149,
+            "min_rental_days": 1,
+            "max_rental_days": 90,
+            "requires_driver_license": true,
+            "min_age": 21,
+            "included_km_per_day": 200,
+            "extra_km_price": 150,
+            "description": "Ce véhicule allie confort, fiabilité et technologie moderne. Idéal pour un usage quotidien en ville comme pour les longs trajets, il offre une bonne tenue de route et une consommation maîtrisée.\n\nL'intérieur spacieux et bien fini propose des équipements modernes : climatisation automatique, écran multimédia et caméra de recul, pour un confort de conduite optimal à Abidjan comme à l'intérieur du pays.\n\nEntretenu selon les recommandations du constructeur et vérifié par notre équipe avant sa mise en ligne, il est prêt à prendre la route dès son acquisition.",
+            "description_en": null,
+            "short_description": "Confort, fiabilité et technologie moderne pour un usage quotidien serein.",
+            "short_description_en": null,
+            "features": [
+                "Bluetooth",
+                "GPS",
+                "Climatisation"
+            ],
+            "video_url": null,
+            "conditions": null,
+            "meta_title": null,
+            "meta_title_en": null,
+            "meta_description": null,
+            "meta_description_en": null,
+            "images": [
+                {
+                    "id": 125,
+                    "url": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": true
+                },
+                {
+                    "id": 126,
+                    "url": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                },
+                {
+                    "id": 127,
+                    "url": "https://images.unsplash.com/photo-1586016413664-864c0dd76f53?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                }
+            ]
+        },
+        {
+            "id": 55,
+            "name": "Song Plus",
+            "name_en": null,
+            "slug": "song-plus-57859",
+            "year": 2022,
+            "fuel_type": "electrique",
+            "transmission": "manuelle",
+            "seats": 5,
+            "price_per_day": 79308,
+            "price_per_week": 475848,
+            "price_per_month": 1982700,
+            "is_featured": false,
+            "is_active": true,
+            "brand": {
+                "id": 26,
+                "name": "MG",
+                "slug": "mg",
+                "logo": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "category": {
+                "id": 25,
+                "name": "Pick-up",
+                "slug": "pick-up",
+                "image": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "primary_image": {
+                "id": 128,
+                "url": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1000&h=700&fit=crop&q=75&auto=format",
+                "alt_text": null,
+                "is_primary": true
+            },
+            "color": "teal",
+            "deposit_amount": 237924,
+            "min_rental_days": 1,
+            "max_rental_days": 90,
+            "requires_driver_license": true,
+            "min_age": 21,
+            "included_km_per_day": 200,
+            "extra_km_price": 150,
+            "description": "Pensé pour les conducteurs exigeants, ce véhicule combine performance, technologie et élégance. Sa motorisation réactive et son châssis bien équilibré procurent une expérience de conduite agréable en toutes circonstances.\n\nÀ l'intérieur, la finition haut de gamme et les équipements modernes (climatisation automatique bi-zone, caméra de recul, connectivité smartphone) apportent un vrai confort au quotidien.\n\nDisponible dès maintenant, ce véhicule a passé avec succès notre contrôle qualité avant sa mise en ligne.",
+            "description_en": null,
+            "short_description": "Spacieux et sûr, le compagnon idéal pour les trajets en famille.",
+            "short_description_en": null,
+            "features": [
+                "Climatisation",
+                "Bluetooth",
+                "GPS"
+            ],
+            "video_url": null,
+            "conditions": null,
+            "meta_title": null,
+            "meta_title_en": null,
+            "meta_description": null,
+            "meta_description_en": null,
+            "images": [
+                {
+                    "id": 128,
+                    "url": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": true
+                },
+                {
+                    "id": 129,
+                    "url": "https://images.unsplash.com/photo-1586016413664-864c0dd76f53?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                },
+                {
+                    "id": 130,
+                    "url": "https://images.unsplash.com/photo-1756664825749-d481c5a94a57?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                }
+            ]
+        },
+        {
+            "id": 56,
+            "name": "ZS",
+            "name_en": null,
+            "slug": "zs-35590",
+            "year": 2025,
+            "fuel_type": "hybride",
+            "transmission": "automatique",
+            "seats": 7,
+            "price_per_day": 44999,
+            "price_per_week": 269994,
+            "price_per_month": 1124975,
+            "is_featured": false,
+            "is_active": true,
+            "brand": {
+                "id": 24,
+                "name": "Chery",
+                "slug": "chery",
+                "logo": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "category": {
+                "id": 23,
+                "name": "SUV",
+                "slug": "suv",
+                "image": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "primary_image": {
+                "id": 131,
+                "url": "https://images.unsplash.com/photo-1586016413664-864c0dd76f53?w=1000&h=700&fit=crop&q=75&auto=format",
+                "alt_text": null,
+                "is_primary": true
+            },
+            "color": "yellow",
+            "deposit_amount": 134997,
+            "min_rental_days": 1,
+            "max_rental_days": 90,
+            "requires_driver_license": true,
+            "min_age": 21,
+            "included_km_per_day": 200,
+            "extra_km_price": 150,
+            "description": "Un choix judicieux pour qui recherche un véhicule économique à l'usage sans sacrifier le confort. Sa consommation raisonnable et son entretien accessible en font une valeur sûre pour un usage quotidien ou professionnel.\n\nL'habitacle, clair et bien agencé, propose des rangements pratiques et une bonne habitabilité arrière, idéale pour les trajets en famille ou entre collègues.\n\nCe véhicule est disponible immédiatement et a été préparé avec soin par notre atelier avant sa mise à disposition.",
+            "description_en": null,
+            "short_description": "Performance et élégance pour les conducteurs exigeants.",
+            "short_description_en": null,
+            "features": [
+                "GPS",
+                "Régulateur de vitesse",
+                "Climatisation"
+            ],
+            "video_url": null,
+            "conditions": null,
+            "meta_title": null,
+            "meta_title_en": null,
+            "meta_description": null,
+            "meta_description_en": null,
+            "images": [
+                {
+                    "id": 131,
+                    "url": "https://images.unsplash.com/photo-1586016413664-864c0dd76f53?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": true
+                },
+                {
+                    "id": 132,
+                    "url": "https://images.unsplash.com/photo-1756664825749-d481c5a94a57?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                },
+                {
+                    "id": 133,
+                    "url": "https://images.unsplash.com/photo-1739167378790-836fc651869c?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                }
+            ]
+        },
+        {
+            "id": 57,
+            "name": "Omoda 5",
+            "name_en": null,
+            "slug": "omoda-5-8305",
+            "year": 2022,
+            "fuel_type": "electrique",
+            "transmission": "manuelle",
+            "seats": 7,
+            "price_per_day": 45999,
+            "price_per_week": 275994,
+            "price_per_month": 1149975,
+            "is_featured": false,
+            "is_active": true,
+            "brand": {
+                "id": 24,
+                "name": "Chery",
+                "slug": "chery",
+                "logo": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "category": {
+                "id": 26,
+                "name": "Citadine",
+                "slug": "citadine",
+                "image": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "primary_image": {
+                "id": 134,
+                "url": "https://images.unsplash.com/photo-1756664825749-d481c5a94a57?w=1000&h=700&fit=crop&q=75&auto=format",
+                "alt_text": null,
+                "is_primary": true
+            },
+            "color": "fuchsia",
+            "deposit_amount": 137997,
+            "min_rental_days": 1,
+            "max_rental_days": 90,
+            "requires_driver_license": true,
+            "min_age": 21,
+            "included_km_per_day": 200,
+            "extra_km_price": 150,
+            "description": "Véhicule familial par excellence, il combine espace, sécurité et technologie. Son coffre généreux et sa modularité intérieure conviennent parfaitement aux familles nombreuses ou aux professionnels ayant besoin d'emporter du matériel.\n\nÉquipé d'une motorisation efficace et sobre, il assure des trajets sereins que ce soit dans le trafic d'Abidjan ou sur route ouverte. La connectivité Bluetooth et le régulateur de vitesse rendent chaque trajet plus agréable.\n\nNos techniciens ont contrôlé l'ensemble des organes mécaniques avant sa mise en ligne pour vous garantir un véhicule fiable.",
+            "description_en": null,
+            "short_description": "Design moderne et polyvalent, à l'aise en ville comme sur route.",
+            "short_description_en": null,
+            "features": [
+                "Climatisation",
+                "Bluetooth",
+                "Régulateur de vitesse"
+            ],
+            "video_url": null,
+            "conditions": null,
+            "meta_title": null,
+            "meta_title_en": null,
+            "meta_description": null,
+            "meta_description_en": null,
+            "images": [
+                {
+                    "id": 134,
+                    "url": "https://images.unsplash.com/photo-1756664825749-d481c5a94a57?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": true
+                },
+                {
+                    "id": 135,
+                    "url": "https://images.unsplash.com/photo-1739167378790-836fc651869c?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                },
+                {
+                    "id": 136,
+                    "url": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                }
+            ]
+        },
+        {
+            "id": 58,
+            "name": "ZS",
+            "name_en": null,
+            "slug": "zs-44164",
+            "year": 2023,
+            "fuel_type": "electrique",
+            "transmission": "automatique",
+            "seats": 2,
+            "price_per_day": 25847,
+            "price_per_week": 155082,
+            "price_per_month": 646175,
+            "is_featured": false,
+            "is_active": true,
+            "brand": {
+                "id": 24,
+                "name": "Chery",
+                "slug": "chery",
+                "logo": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "category": {
+                "id": 26,
+                "name": "Citadine",
+                "slug": "citadine",
+                "image": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "primary_image": {
+                "id": 137,
+                "url": "https://images.unsplash.com/photo-1739167378790-836fc651869c?w=1000&h=700&fit=crop&q=75&auto=format",
+                "alt_text": null,
+                "is_primary": true
+            },
+            "color": "blue",
+            "deposit_amount": 77541,
+            "min_rental_days": 1,
+            "max_rental_days": 90,
+            "requires_driver_license": true,
+            "min_age": 21,
+            "included_km_per_day": 200,
+            "extra_km_price": 150,
+            "description": "Ce modèle séduit par son design moderne et sa polyvalence, aussi à l'aise en ville que sur les grands axes. La position de conduite surélevée offre une excellente visibilité et un sentiment de sécurité renforcé.\n\nL'équipement de série comprend la climatisation, un système multimédia tactile et des aides à la conduite qui facilitent les manœuvres et le stationnement.\n\nComme tous nos véhicules, il a été inspecté avant sa mise en ligne : kilométrage, état général et documents administratifs ont été vérifiés par notre équipe.",
+            "description_en": null,
+            "short_description": "Spacieux et sûr, le compagnon idéal pour les trajets en famille.",
+            "short_description_en": null,
+            "features": [
+                "Bluetooth",
+                "GPS",
+                "Régulateur de vitesse"
+            ],
+            "video_url": null,
+            "conditions": null,
+            "meta_title": null,
+            "meta_title_en": null,
+            "meta_description": null,
+            "meta_description_en": null,
+            "images": [
+                {
+                    "id": 137,
+                    "url": "https://images.unsplash.com/photo-1739167378790-836fc651869c?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": true
+                },
+                {
+                    "id": 138,
+                    "url": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                },
+                {
+                    "id": 139,
+                    "url": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                }
+            ]
+        },
+        {
+            "id": 59,
+            "name": "Omoda 5",
+            "name_en": null,
+            "slug": "omoda-5-64716",
+            "year": 2021,
+            "fuel_type": "diesel",
+            "transmission": "manuelle",
+            "seats": 4,
+            "price_per_day": 83324,
+            "price_per_week": 499944,
+            "price_per_month": 2083100,
+            "is_featured": false,
+            "is_active": true,
+            "brand": {
+                "id": 24,
+                "name": "Chery",
+                "slug": "chery",
+                "logo": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "category": {
+                "id": 23,
+                "name": "SUV",
+                "slug": "suv",
+                "image": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "primary_image": {
+                "id": 140,
+                "url": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=1000&h=700&fit=crop&q=75&auto=format",
+                "alt_text": null,
+                "is_primary": true
+            },
+            "color": "white",
+            "deposit_amount": 249972,
+            "min_rental_days": 1,
+            "max_rental_days": 90,
+            "requires_driver_license": true,
+            "min_age": 21,
+            "included_km_per_day": 200,
+            "extra_km_price": 150,
+            "description": "Ce véhicule allie confort, fiabilité et technologie moderne. Idéal pour un usage quotidien en ville comme pour les longs trajets, il offre une bonne tenue de route et une consommation maîtrisée.\n\nL'intérieur spacieux et bien fini propose des équipements modernes : climatisation automatique, écran multimédia et caméra de recul, pour un confort de conduite optimal à Abidjan comme à l'intérieur du pays.\n\nEntretenu selon les recommandations du constructeur et vérifié par notre équipe avant sa mise en ligne, il est prêt à prendre la route dès son acquisition.",
+            "description_en": null,
+            "short_description": "Spacieux et sûr, le compagnon idéal pour les trajets en famille.",
+            "short_description_en": null,
+            "features": [
+                "GPS",
+                "Régulateur de vitesse",
+                "Bluetooth"
+            ],
+            "video_url": null,
+            "conditions": null,
+            "meta_title": null,
+            "meta_title_en": null,
+            "meta_description": null,
+            "meta_description_en": null,
+            "images": [
+                {
+                    "id": 140,
+                    "url": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": true
+                },
+                {
+                    "id": 141,
+                    "url": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                },
+                {
+                    "id": 142,
+                    "url": "https://images.unsplash.com/photo-1586016413664-864c0dd76f53?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                }
+            ]
+        },
+        {
+            "id": 60,
+            "name": "Tiggo 7 Pro",
+            "name_en": null,
+            "slug": "tiggo-7-pro-84353",
+            "year": 2023,
+            "fuel_type": "essence",
+            "transmission": "automatique",
+            "seats": 5,
+            "price_per_day": 31876,
+            "price_per_week": 191256,
+            "price_per_month": 796900,
+            "is_featured": false,
+            "is_active": true,
+            "brand": {
+                "id": 23,
+                "name": "BYD",
+                "slug": "byd",
+                "logo": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "category": {
+                "id": 23,
+                "name": "SUV",
+                "slug": "suv",
+                "image": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "primary_image": {
+                "id": 143,
+                "url": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1000&h=700&fit=crop&q=75&auto=format",
+                "alt_text": null,
+                "is_primary": true
+            },
+            "color": "maroon",
+            "deposit_amount": 95628,
+            "min_rental_days": 1,
+            "max_rental_days": 90,
+            "requires_driver_license": true,
+            "min_age": 21,
+            "included_km_per_day": 200,
+            "extra_km_price": 150,
+            "description": "Ce véhicule allie confort, fiabilité et technologie moderne. Idéal pour un usage quotidien en ville comme pour les longs trajets, il offre une bonne tenue de route et une consommation maîtrisée.\n\nL'intérieur spacieux et bien fini propose des équipements modernes : climatisation automatique, écran multimédia et caméra de recul, pour un confort de conduite optimal à Abidjan comme à l'intérieur du pays.\n\nEntretenu selon les recommandations du constructeur et vérifié par notre équipe avant sa mise en ligne, il est prêt à prendre la route dès son acquisition.",
+            "description_en": null,
+            "short_description": "Robuste et économique, parfaitement adapté aux routes ivoiriennes.",
+            "short_description_en": null,
+            "features": [
+                "GPS",
+                "Climatisation",
+                "Bluetooth"
+            ],
+            "video_url": null,
+            "conditions": null,
+            "meta_title": null,
+            "meta_title_en": null,
+            "meta_description": null,
+            "meta_description_en": null,
+            "images": [
+                {
+                    "id": 143,
+                    "url": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": true
+                },
+                {
+                    "id": 144,
+                    "url": "https://images.unsplash.com/photo-1586016413664-864c0dd76f53?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                },
+                {
+                    "id": 145,
+                    "url": "https://images.unsplash.com/photo-1756664825749-d481c5a94a57?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                }
+            ]
+        },
+        {
+            "id": 61,
+            "name": "Yuan Plus",
+            "name_en": null,
+            "slug": "yuan-plus-85140",
+            "year": 2020,
+            "fuel_type": "essence",
+            "transmission": "automatique",
+            "seats": 4,
+            "price_per_day": 34127,
+            "price_per_week": 204762,
+            "price_per_month": 853175,
+            "is_featured": false,
+            "is_active": true,
+            "brand": {
+                "id": 23,
+                "name": "BYD",
+                "slug": "byd",
+                "logo": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "category": {
+                "id": 23,
+                "name": "SUV",
+                "slug": "suv",
+                "image": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "primary_image": {
+                "id": 146,
+                "url": "https://images.unsplash.com/photo-1586016413664-864c0dd76f53?w=1000&h=700&fit=crop&q=75&auto=format",
+                "alt_text": null,
+                "is_primary": true
+            },
+            "color": "silver",
+            "deposit_amount": 102381,
+            "min_rental_days": 1,
+            "max_rental_days": 90,
+            "requires_driver_license": true,
+            "min_age": 21,
+            "included_km_per_day": 200,
+            "extra_km_price": 150,
+            "description": "Un modèle apprécié pour son excellent rapport qualité-prix et sa robustesse à toute épreuve, particulièrement adapté aux routes ivoiriennes. Sa garde au sol confortable et sa suspension bien calibrée en font un compagnon fiable au quotidien.\n\nÀ bord, on retrouve une finition soignée avec des matériaux de qualité, une bonne insonorisation et des équipements de sécurité complets (ABS, airbags, aide au freinage).\n\nCe véhicule a fait l'objet d'un contrôle technique complet avant sa mise en vente : moteur, freinage, climatisation et carrosserie ont tous été vérifiés.",
+            "description_en": null,
+            "short_description": "Économique à l'usage, sans compromis sur le confort.",
+            "short_description_en": null,
+            "features": [
+                "Bluetooth",
+                "Régulateur de vitesse",
+                "Climatisation"
+            ],
+            "video_url": null,
+            "conditions": null,
+            "meta_title": null,
+            "meta_title_en": null,
+            "meta_description": null,
+            "meta_description_en": null,
+            "images": [
+                {
+                    "id": 146,
+                    "url": "https://images.unsplash.com/photo-1586016413664-864c0dd76f53?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": true
+                },
+                {
+                    "id": 147,
+                    "url": "https://images.unsplash.com/photo-1756664825749-d481c5a94a57?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                },
+                {
+                    "id": 148,
+                    "url": "https://images.unsplash.com/photo-1739167378790-836fc651869c?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                }
+            ]
+        },
+        {
+            "id": 62,
+            "name": "Tiggo 7 Pro",
+            "name_en": null,
+            "slug": "tiggo-7-pro-53449",
+            "year": 2022,
+            "fuel_type": "electrique",
+            "transmission": "manuelle",
+            "seats": 4,
+            "price_per_day": 44937,
+            "price_per_week": 269622,
+            "price_per_month": 1123425,
+            "is_featured": false,
+            "is_active": true,
+            "brand": {
+                "id": 26,
+                "name": "MG",
+                "slug": "mg",
+                "logo": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "category": {
+                "id": 23,
+                "name": "SUV",
+                "slug": "suv",
+                "image": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "primary_image": {
+                "id": 149,
+                "url": "https://images.unsplash.com/photo-1756664825749-d481c5a94a57?w=1000&h=700&fit=crop&q=75&auto=format",
+                "alt_text": null,
+                "is_primary": true
+            },
+            "color": "silver",
+            "deposit_amount": 134811,
+            "min_rental_days": 1,
+            "max_rental_days": 90,
+            "requires_driver_license": true,
+            "min_age": 21,
+            "included_km_per_day": 200,
+            "extra_km_price": 150,
+            "description": "Ce modèle séduit par son design moderne et sa polyvalence, aussi à l'aise en ville que sur les grands axes. La position de conduite surélevée offre une excellente visibilité et un sentiment de sécurité renforcé.\n\nL'équipement de série comprend la climatisation, un système multimédia tactile et des aides à la conduite qui facilitent les manœuvres et le stationnement.\n\nComme tous nos véhicules, il a été inspecté avant sa mise en ligne : kilométrage, état général et documents administratifs ont été vérifiés par notre équipe.",
+            "description_en": null,
+            "short_description": "Robuste et économique, parfaitement adapté aux routes ivoiriennes.",
+            "short_description_en": null,
+            "features": [
+                "GPS",
+                "Régulateur de vitesse",
+                "Bluetooth"
+            ],
+            "video_url": null,
+            "conditions": null,
+            "meta_title": null,
+            "meta_title_en": null,
+            "meta_description": null,
+            "meta_description_en": null,
+            "images": [
+                {
+                    "id": 149,
+                    "url": "https://images.unsplash.com/photo-1756664825749-d481c5a94a57?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": true
+                },
+                {
+                    "id": 150,
+                    "url": "https://images.unsplash.com/photo-1739167378790-836fc651869c?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                },
+                {
+                    "id": 151,
+                    "url": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                }
+            ]
+        },
+        {
+            "id": 63,
+            "name": "Arrizo 6",
+            "name_en": null,
+            "slug": "arrizo-6-26019",
+            "year": 2021,
+            "fuel_type": "essence",
+            "transmission": "automatique",
+            "seats": 7,
+            "price_per_day": 75233,
+            "price_per_week": 451398,
+            "price_per_month": 1880825,
+            "is_featured": false,
+            "is_active": true,
+            "brand": {
+                "id": 23,
+                "name": "BYD",
+                "slug": "byd",
+                "logo": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "category": {
+                "id": 23,
+                "name": "SUV",
+                "slug": "suv",
+                "image": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "primary_image": {
+                "id": 152,
+                "url": "https://images.unsplash.com/photo-1739167378790-836fc651869c?w=1000&h=700&fit=crop&q=75&auto=format",
+                "alt_text": null,
+                "is_primary": true
+            },
+            "color": "maroon",
+            "deposit_amount": 225699,
+            "min_rental_days": 1,
+            "max_rental_days": 90,
+            "requires_driver_license": true,
+            "min_age": 21,
+            "included_km_per_day": 200,
+            "extra_km_price": 150,
+            "description": "Un modèle apprécié pour son excellent rapport qualité-prix et sa robustesse à toute épreuve, particulièrement adapté aux routes ivoiriennes. Sa garde au sol confortable et sa suspension bien calibrée en font un compagnon fiable au quotidien.\n\nÀ bord, on retrouve une finition soignée avec des matériaux de qualité, une bonne insonorisation et des équipements de sécurité complets (ABS, airbags, aide au freinage).\n\nCe véhicule a fait l'objet d'un contrôle technique complet avant sa mise en vente : moteur, freinage, climatisation et carrosserie ont tous été vérifiés.",
+            "description_en": null,
+            "short_description": "Performance et élégance pour les conducteurs exigeants.",
+            "short_description_en": null,
+            "features": [
+                "Climatisation",
+                "Bluetooth",
+                "GPS"
+            ],
+            "video_url": null,
+            "conditions": null,
+            "meta_title": null,
+            "meta_title_en": null,
+            "meta_description": null,
+            "meta_description_en": null,
+            "images": [
+                {
+                    "id": 152,
+                    "url": "https://images.unsplash.com/photo-1739167378790-836fc651869c?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": true
+                },
+                {
+                    "id": 153,
+                    "url": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                },
+                {
+                    "id": 154,
+                    "url": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                }
+            ]
+        },
+        {
+            "id": 64,
+            "name": "Omoda 5",
+            "name_en": null,
+            "slug": "omoda-5-16382",
+            "year": 2025,
+            "fuel_type": "diesel",
+            "transmission": "manuelle",
+            "seats": 7,
+            "price_per_day": 35678,
+            "price_per_week": 214068,
+            "price_per_month": 891950,
+            "is_featured": false,
+            "is_active": true,
+            "brand": {
+                "id": 25,
+                "name": "Haval",
+                "slug": "haval",
+                "logo": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "category": {
+                "id": 24,
+                "name": "Berline",
+                "slug": "berline",
+                "image": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "primary_image": {
+                "id": 155,
+                "url": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=1000&h=700&fit=crop&q=75&auto=format",
+                "alt_text": null,
+                "is_primary": true
+            },
+            "color": "navy",
+            "deposit_amount": 107034,
+            "min_rental_days": 1,
+            "max_rental_days": 90,
+            "requires_driver_license": true,
+            "min_age": 21,
+            "included_km_per_day": 200,
+            "extra_km_price": 150,
+            "description": "Un choix judicieux pour qui recherche un véhicule économique à l'usage sans sacrifier le confort. Sa consommation raisonnable et son entretien accessible en font une valeur sûre pour un usage quotidien ou professionnel.\n\nL'habitacle, clair et bien agencé, propose des rangements pratiques et une bonne habitabilité arrière, idéale pour les trajets en famille ou entre collègues.\n\nCe véhicule est disponible immédiatement et a été préparé avec soin par notre atelier avant sa mise à disposition.",
+            "description_en": null,
+            "short_description": "Spacieux et sûr, le compagnon idéal pour les trajets en famille.",
+            "short_description_en": null,
+            "features": [
+                "Climatisation",
+                "GPS",
+                "Régulateur de vitesse"
+            ],
+            "video_url": null,
+            "conditions": null,
+            "meta_title": null,
+            "meta_title_en": null,
+            "meta_description": null,
+            "meta_description_en": null,
+            "images": [
+                {
+                    "id": 155,
+                    "url": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": true
+                },
+                {
+                    "id": 156,
+                    "url": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                },
+                {
+                    "id": 157,
+                    "url": "https://images.unsplash.com/photo-1586016413664-864c0dd76f53?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                }
+            ]
+        },
+        {
+            "id": 65,
+            "name": "Song Plus",
+            "name_en": null,
+            "slug": "song-plus-12658",
+            "year": 2020,
+            "fuel_type": "diesel",
+            "transmission": "manuelle",
+            "seats": 7,
+            "price_per_day": 90254,
+            "price_per_week": 541524,
+            "price_per_month": 2256350,
+            "is_featured": false,
+            "is_active": true,
+            "brand": {
+                "id": 24,
+                "name": "Chery",
+                "slug": "chery",
+                "logo": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "category": {
+                "id": 24,
+                "name": "Berline",
+                "slug": "berline",
+                "image": null,
+                "is_active": true,
+                "sort_order": 0
+            },
+            "primary_image": {
+                "id": 158,
+                "url": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1000&h=700&fit=crop&q=75&auto=format",
+                "alt_text": null,
+                "is_primary": true
+            },
+            "color": "black",
+            "deposit_amount": 270762,
+            "min_rental_days": 1,
+            "max_rental_days": 90,
+            "requires_driver_license": true,
+            "min_age": 21,
+            "included_km_per_day": 200,
+            "extra_km_price": 150,
+            "description": "Un choix judicieux pour qui recherche un véhicule économique à l'usage sans sacrifier le confort. Sa consommation raisonnable et son entretien accessible en font une valeur sûre pour un usage quotidien ou professionnel.\n\nL'habitacle, clair et bien agencé, propose des rangements pratiques et une bonne habitabilité arrière, idéale pour les trajets en famille ou entre collègues.\n\nCe véhicule est disponible immédiatement et a été préparé avec soin par notre atelier avant sa mise à disposition.",
+            "description_en": null,
+            "short_description": "Performance et élégance pour les conducteurs exigeants.",
+            "short_description_en": null,
+            "features": [
+                "Régulateur de vitesse",
+                "GPS",
+                "Climatisation"
+            ],
+            "video_url": null,
+            "conditions": null,
+            "meta_title": null,
+            "meta_title_en": null,
+            "meta_description": null,
+            "meta_description_en": null,
+            "images": [
+                {
+                    "id": 158,
+                    "url": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": true
+                },
+                {
+                    "id": 159,
+                    "url": "https://images.unsplash.com/photo-1586016413664-864c0dd76f53?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                },
+                {
+                    "id": 160,
+                    "url": "https://images.unsplash.com/photo-1756664825749-d481c5a94a57?w=1000&h=700&fit=crop&q=75&auto=format",
+                    "alt_text": null,
+                    "is_primary": false
+                }
+            ]
+        }
+    ]
+}

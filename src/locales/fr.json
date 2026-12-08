@@ -1,0 +1,473 @@
+{
+  "nav": {
+    "vente": "Vente",
+    "location": "Location",
+    "apropos": "À propos",
+    "contact": "Contact",
+    "appointment": "Prendre rendez-vous",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu"
+  },
+  "common": {
+    "language": "Langue",
+    "seeCatalogue": "Voir tout le catalogue",
+    "french": "Français",
+    "english": "Anglais",
+    "chinese": "Chinois"
+  },
+  "cookieBanner": {
+    "message": "Ce site utilise des cookies pour améliorer votre expérience et mesurer son audience.",
+    "decline": "Refuser",
+    "accept": "Accepter"
+  },
+  "footer": {
+    "tagline": "Votre partenaire automobile à Abidjan — vente de véhicules chinois neufs et location courte, moyenne et longue durée.",
+    "navigation": "Navigation",
+    "vente": "Vente de véhicules",
+    "location": "Location de véhicules",
+    "apropos": "À propos",
+    "notrePolitique": "Notre politique",
+    "contact": "Contact",
+    "contactTitle": "Contact",
+    "address": "Boulevard Latrille, Cocody, Abidjan",
+    "copyright": "Tous droits réservés.",
+    "mentionsLegales": "Mentions légales",
+    "confidentialite": "Confidentialité",
+    "cookies": "Cookies"
+  },
+  "home": {
+    "hero": {
+      "titleLine1": "Achetez ou louez votre véhicule",
+      "titleAccent": "en toute confiance",
+      "subtitle": "DriveHub CI — votre partenaire automobile à Abidjan. Vente de véhicules chinois neufs et location courte, moyenne et longue durée.",
+      "ctaVente": "Voir les véhicules à vendre",
+      "ctaLocation": "Louer un véhicule"
+    },
+    "stats": {
+      "vehicles": "Véhicules à vendre",
+      "rentals": "Véhicules en location",
+      "brands": "Marques partenaires",
+      "basedIn": "Basé à",
+      "city": "Abidjan"
+    },
+    "trust": {
+      "verified": "Véhicules vérifiés",
+      "transparentPricing": "Tarifs transparents",
+      "fastResponse": "Réponse rapide",
+      "basedIn": "Basés à Abidjan"
+    },
+    "categoryGrid": {
+      "eyebrow": "Explorer",
+      "title": "Nos catégories de véhicules"
+    },
+    "companyStory": {
+      "badgeTitle": "Véhicules vérifiés",
+      "badgeSub": "Avant chaque mise en ligne",
+      "eyebrow": "Notre histoire",
+      "title": "Une entreprise pensée pour votre mobilité",
+      "paragraph1": "DriveHub CI est née à Abidjan avec une conviction simple : acheter ou louer un véhicule devrait être rapide, transparent et sans mauvaise surprise. Nous sélectionnons des véhicules chinois neufs à des prix compétitifs et proposons des solutions de location flexibles pour les particuliers comme pour les entreprises.",
+      "paragraph2": "De la prise de contact à la remise des clés, notre équipe locale vous accompagne à chaque étape.",
+      "cta": "Découvrir notre histoire"
+    },
+    "cta": {
+      "title": "Prêt à démarrer ?",
+      "subtitle": "Parcourez notre catalogue ou contactez-nous directement pour discuter de votre projet.",
+      "ctaVente": "Voir les véhicules",
+      "ctaContact": "Nous contacter"
+    },
+    "featuredVehicles": {
+      "eyebrow": "Vente",
+      "title": "Véhicules à vendre en vedette",
+      "previous": "Précédent",
+      "next": "Suivant"
+    },
+    "featuredRentals": {
+      "eyebrow": "Location",
+      "title": "Véhicules disponibles à la location",
+      "previous": "Précédent",
+      "next": "Suivant"
+    },
+    "brandsStrip": {
+      "title": "Marques disponibles"
+    },
+    "announcementBar": {
+      "verified": "🚗 Véhicules vérifiés avant mise en ligne",
+      "response": "📞 Réponse sous 1h en journée",
+      "flexible": "🔑 Location flexible — jour, semaine ou mois",
+      "based": "📍 Basés à Abidjan, Côte d'Ivoire"
+    }
+  },
+  "about": {
+    "hero": {
+      "eyebrow": "À propos",
+      "title": "Notre histoire",
+      "text": "DriveHub CI est une entreprise automobile basée à Abidjan, Côte d'Ivoire. Nous proposons deux services complémentaires : la vente de véhicules chinois neufs à des prix compétitifs, et la location de véhicules pour particuliers et entreprises, sur des durées courtes, moyennes ou longues. Notre objectif est simple : rendre la mobilité accessible et fiable pour tous nos clients.",
+      "ctaCatalogue": "Voir le catalogue",
+      "ctaContact": "Nous contacter"
+    },
+    "values": {
+      "eyebrow": "Nos valeurs",
+      "title": "Pourquoi nous choisir",
+      "subtitle": "Ce qui guide chacune de nos interactions avec vous, de la première visite du catalogue jusqu'à la remise des clés.",
+      "confiance": {
+        "title": "Confiance",
+        "description": "Chaque véhicule est vérifié avant d'être proposé à la vente ou à la location."
+      },
+      "proximite": {
+        "title": "Proximité",
+        "description": "Une équipe locale, disponible et réactive, qui connaît le marché ivoirien."
+      },
+      "transparence": {
+        "title": "Transparence",
+        "description": "Des prix clairs et des conditions de location détaillées, sans surprise."
+      },
+      "reactivite": {
+        "title": "Réactivité",
+        "description": "Une réponse à vos demandes en moins d'une heure, en journée."
+      },
+      "qualite": {
+        "title": "Qualité",
+        "description": "Des véhicules bien entretenus et des démarches simples, du premier contact à la livraison."
+      },
+      "ancrageLocal": {
+        "title": "Ancrage local",
+        "description": "Basés à Abidjan, nous comprenons les besoins de mobilité en Côte d'Ivoire."
+      }
+    },
+    "midCta": {
+      "eyebrow": "Prêt à démarrer ?",
+      "title": "Trouvez votre véhicule dès aujourd'hui",
+      "text": "Achat ou location, notre équipe vous accompagne à chaque étape. Parcourez le catalogue ou prenez rendez-vous directement avec un conseiller.",
+      "ctaVente": "Voir les véhicules",
+      "ctaContact": "Prendre rendez-vous"
+    },
+    "process": {
+      "eyebrow": "Comment ça marche",
+      "title": "De la recherche aux clés en main",
+      "subtitle": "Un parcours simple, pensé pour vous faire gagner du temps.",
+      "parcourez": {
+        "title": "Parcourez",
+        "description": "Explorez notre catalogue de véhicules à vendre ou à louer, avec photos et fiches détaillées."
+      },
+      "contactezNous": {
+        "title": "Contactez-nous",
+        "description": "Envoyez une demande en ligne ou écrivez-nous sur WhatsApp, nous répondons en moins d'une heure."
+      },
+      "echangezValidez": {
+        "title": "Échangez et validez",
+        "description": "Notre équipe vous conseille, organise un essai et finalise les conditions avec vous."
+      },
+      "prenezLaRoute": {
+        "title": "Prenez la route",
+        "description": "Récupérez votre véhicule acheté ou loué, prêt à rouler, avec toute la documentation nécessaire."
+      }
+    },
+    "testimonials": {
+      "eyebrow": "Avis clients",
+      "title": "Ce que disent nos clients",
+      "kouadio": {
+        "name": "Kouadio A.",
+        "role": "Client — Achat véhicule",
+        "quote": "Processus simple et rapide. J'ai pu comparer plusieurs modèles et négocier sereinement. Le véhicule était conforme aux photos."
+      },
+      "fatou": {
+        "name": "Fatou D.",
+        "role": "Cliente — Location entreprise",
+        "quote": "Nous louons régulièrement des véhicules pour nos déplacements professionnels. Toujours ponctuels, toujours propres."
+      },
+      "yao": {
+        "name": "Yao B.",
+        "role": "Client — Location courte durée",
+        "quote": "Réservation faite en ligne en quelques minutes, véhicule récupéré le jour même. Un service que je recommande à Abidjan."
+      }
+    },
+    "legalInfo": {
+      "eyebrow": "Informations légales",
+      "title": "Une entreprise enregistrée et transparente",
+      "subtitle": "DriveHub CI opère en toute légalité en Côte d'Ivoire. Nos informations d'enregistrement sont disponibles sur simple demande.",
+      "rccm": "RCCM",
+      "taxId": "Numéro de Compte Contribuable",
+      "headquarters": "Siège social",
+      "legalForm": "Forme juridique",
+      "legalFormValue": "Entreprise enregistrée"
+    }
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Contactez-nous",
+    "subtitle": "Une question sur un véhicule, une location ou un partenariat ? Écrivez-nous.",
+    "phone": "Téléphone",
+    "email": "Email",
+    "address": "Adresse",
+    "hours": "Horaires",
+    "hoursValue": "Lun - Sam · 8h - 18h",
+    "whatsapp": "Discuter sur WhatsApp",
+    "form": {
+      "title": "Demander des informations",
+      "success": "Votre demande a bien été envoyée. Nous vous contacterons rapidement.",
+      "name": "Nom complet",
+      "phone": "Téléphone",
+      "email": "Email (optionnel)",
+      "type": "Type de demande",
+      "typeContact": "Demande d'information",
+      "typeAppointment": "Prendre rendez-vous",
+      "typeFinancing": "Financement",
+      "preferredDate": "Date souhaitée",
+      "message": "Message (optionnel)",
+      "genericError": "Une erreur s'est produite. Veuillez réessayer.",
+      "sending": "Envoi en cours...",
+      "submit": "Envoyer la demande"
+    }
+  },
+  "vehicle": {
+    "status": {
+      "disponible": "Disponible",
+      "vendu": "Vendu",
+      "reserve": "Réservé"
+    },
+    "fuelType": {
+      "essence": "Essence",
+      "diesel": "Diesel",
+      "electrique": "Électrique",
+      "hybride": "Hybride"
+    },
+    "photoComingSoon": "Photo à venir",
+    "viewVehicle": "Voir le véhicule",
+    "seeDetails": "Voir les détails",
+    "bookNow": "Réserver maintenant",
+    "seats": "places",
+    "from": "À partir de",
+    "perDay": "/jour",
+    "perWeek": "/ semaine"
+  },
+  "vehicleFilters": {
+    "toggle": "Filtres",
+    "brand": "Marque",
+    "all": "Toutes",
+    "category": "Catégorie",
+    "fuel": "Carburant",
+    "allMasculine": "Tous",
+    "sortBy": "Trier par",
+    "sortRecent": "Plus récents",
+    "sortPriceAsc": "Prix croissant",
+    "sortPriceDesc": "Prix décroissant"
+  },
+  "vente": {
+    "catalogue": {
+      "eyebrow": "Catalogue",
+      "title": "Nos véhicules à vendre",
+      "loading": "Chargement des véhicules...",
+      "empty": "Aucun véhicule trouvé pour ces critères."
+    },
+    "show": {
+      "loading": "Chargement...",
+      "notFound": "Ce véhicule n'existe pas ou n'est plus disponible.",
+      "backToCatalogue": "Retour au catalogue",
+      "home": "Accueil",
+      "vente": "Vente",
+      "year": "Année",
+      "mileage": "Kilométrage",
+      "fuel": "Carburant",
+      "transmission": "Boîte de vitesse",
+      "color": "Couleur",
+      "seats": "Places",
+      "inspected": "Véhicule inspecté",
+      "historyVerified": "Historique vérifié",
+      "warrantyIncluded": "Garantie incluse",
+      "requestVehicle": "Demander ce véhicule",
+      "video": "Vidéo de présentation",
+      "description": "Description",
+      "features": "Équipements",
+      "verified": "Véhicule vérifié",
+      "fastResponse": "Réponse sous 1h",
+      "price": "Prix"
+    }
+  },
+  "location": {
+    "catalogue": {
+      "eyebrow": "Catalogue",
+      "title": "Nos véhicules disponibles à la location",
+      "loading": "Chargement des véhicules...",
+      "empty": "Aucun véhicule trouvé pour ces critères."
+    },
+    "show": {
+      "loading": "Chargement...",
+      "notFound": "Ce véhicule n'existe pas ou n'est plus disponible à la location.",
+      "backToCatalogue": "Retour au catalogue",
+      "home": "Accueil",
+      "location": "Location",
+      "available": "Disponible à la location",
+      "year": "Année",
+      "seats": "Places",
+      "fuel": "Carburant",
+      "transmission": "Boîte de vitesse",
+      "color": "Couleur",
+      "minAge": "Âge minimum",
+      "years": "ans",
+      "inspected": "Véhicule inspecté",
+      "historyVerified": "Historique vérifié",
+      "assistanceIncluded": "Assistance incluse",
+      "bookVehicle": "Réserver ce véhicule",
+      "video": "Vidéo de présentation",
+      "description": "Description",
+      "features": "Équipements",
+      "conditionsTitle": "Conditions de location",
+      "minDuration": "Durée minimum",
+      "days": "jour(s)",
+      "kmIncluded": "km inclus par jour",
+      "licenseRequired": "Permis de conduire obligatoire",
+      "verified": "Véhicule vérifié",
+      "quickConfirmation": "Confirmation rapide",
+      "from": "À partir de",
+      "book": "Réserver"
+    },
+    "form": {
+      "title": "Réserver ce véhicule",
+      "pickupDate": "📅 Date de prise en charge",
+      "returnDate": "📅 Date de retour",
+      "choosedate": "Choisir une date",
+      "checking": "Vérification en cours...",
+      "available": "✅ Véhicule disponible pour ces dates !",
+      "duration": "Durée",
+      "days": "jour(s)",
+      "estimatedTotal": "Total estimé",
+      "unavailable": "❌ Véhicule non disponible pour ces dates. Veuillez choisir d'autres dates.",
+      "fullName": "Nom complet",
+      "phone": "Téléphone",
+      "email": "Email (optionnel)",
+      "licenseNumber": "Numéro de permis de conduire",
+      "pickupLocation": "Lieu de prise en charge (optionnel)",
+      "genericError": "Une erreur s'est produite. Veuillez réessayer.",
+      "sending": "Envoi en cours...",
+      "confirm": "Confirmer la réservation",
+      "depositRequired": "Caution requise",
+      "successTitle": "Réservation enregistrée !",
+      "successNumber": "Numéro",
+      "successBody": ". Notre équipe vous contactera rapidement."
+    }
+  },
+  "legal": {
+    "eyebrow": "Légal",
+    "trustEyebrow": "Confiance",
+    "updatedAt": "Dernière mise à jour",
+    "contactNote": "Pour toute question, contactez-nous via notre",
+    "contactPageLink": "page de contact",
+    "mentions": {
+      "title": "Mentions légales",
+      "editorTitle": "Éditeur du site",
+      "editorText": "Le site DriveHub CI est édité par DriveHub CI, entreprise automobile enregistrée en Côte d'Ivoire.",
+      "rccm": "RCCM",
+      "taxId": "Numéro de Compte Contribuable",
+      "headquarters": "Siège social",
+      "email": "Email",
+      "phone": "Téléphone",
+      "hostingTitle": "Hébergement",
+      "hostingText": "Ce site est hébergé par un prestataire d'hébergement professionnel garantissant la disponibilité et la sécurité des données qui y transitent.",
+      "ipTitle": "Propriété intellectuelle",
+      "ipText": "L'ensemble des éléments présents sur ce site (textes, photographies, logos, charte graphique) est protégé par le droit de la propriété intellectuelle. Toute reproduction, représentation ou diffusion, totale ou partielle, sans autorisation préalable de DriveHub CI est interdite.",
+      "liabilityTitle": "Responsabilité",
+      "liabilityText": "DriveHub CI met tout en œuvre pour assurer l'exactitude des informations publiées sur ce site (descriptifs, prix, disponibilité des véhicules). Ces informations sont toutefois communiquées à titre indicatif et peuvent être modifiées sans préavis. DriveHub CI ne saurait être tenu responsable d'erreurs ou d'omissions, ni de l'indisponibilité temporaire du site.",
+      "linksTitle": "Liens externes",
+      "linksText": "Notre site peut contenir des liens vers des sites tiers (WhatsApp, réseaux sociaux). DriveHub CI n'exerce aucun contrôle sur ces sites et décline toute responsabilité quant à leur contenu.",
+      "lawTitle": "Droit applicable",
+      "lawText": "Les présentes mentions légales sont soumises au droit ivoirien. Tout litige relatif à l'utilisation de ce site relève de la compétence des juridictions d'Abidjan, Côte d'Ivoire."
+    },
+    "policy": {
+      "title": "Notre politique",
+      "warrantyTitle": "Garantie sur les véhicules vendus",
+      "warrantyText": "Chaque véhicule neuf vendu par DriveHub CI est couvert par la garantie constructeur en vigueur pour la marque concernée. Nos conseillers vous communiquent la durée exacte et les conditions de la garantie avant toute signature, ainsi que la liste de nos partenaires agréés pour l'entretien et les réparations couvertes.",
+      "inspectionTitle": "Contrôle avant mise en ligne",
+      "inspectionText": "Avant d'être proposé à la vente ou à la location, chaque véhicule fait l'objet d'une inspection : état général, kilométrage, équipements et conformité des documents. Les informations affichées sur la fiche du véhicule reflètent cette vérification.",
+      "rentalTitle": "Politique de location",
+      "rentalItem1": "Permis de conduire valide obligatoire, conforme à la réglementation en vigueur.",
+      "rentalItem2": "Une caution est demandée à la prise en charge du véhicule et restituée à son retour, sous réserve de l'état du véhicule.",
+      "rentalItem3": "Un kilométrage inclus est précisé sur chaque fiche véhicule ; tout dépassement est facturé selon nos conditions.",
+      "rentalItem4": "Toute annulation de réservation doit être signalée au moins 24 heures avant la prise en charge prévue.",
+      "afterSalesTitle": "Service après-vente",
+      "afterSalesText": "Notre équipe reste disponible après votre achat ou pendant votre location pour toute question technique ou administrative. En cas de panne ou de problème sur un véhicule en location, contactez-nous immédiatement : une solution (intervention ou véhicule de remplacement) vous sera proposée dans les meilleurs délais.",
+      "deliveryTitle": "Livraison et remise des clés",
+      "deliveryText": "Selon votre localisation à Abidjan, la remise du véhicule peut se faire dans nos locaux ou, sur demande, à une adresse convenue avec notre équipe. Tous les documents nécessaires (carte grise, attestation d'assurance, contrat) vous sont remis lors de la prise en charge.",
+      "pricingTitle": "Transparence des prix",
+      "pricingText": "Les prix affichés sur le site n'incluent aucun frais caché. Toute condition particulière (assurance additionnelle, kilométrage supplémentaire, options) est communiquée clairement avant toute confirmation d'achat ou de réservation.",
+      "contactNotePrefix": "Une question sur notre politique ou sur un véhicule en particulier ? Contactez-nous via notre",
+      "contactNoteSuffix": ", nous répondons en moins d'une heure en journée."
+    },
+    "privacy": {
+      "title": "Politique de confidentialité",
+      "introTitle": "Introduction",
+      "introText": "DriveHub CI (« nous », « notre ») accorde une grande importance à la protection de vos données personnelles. Cette politique de confidentialité explique quelles informations nous collectons lorsque vous utilisez notre site, comment nous les utilisons et quels sont vos droits.",
+      "collectTitle": "Données que nous collectons",
+      "collectItem1": "Nom complet, numéro de téléphone et adresse email, lorsque vous remplissez un formulaire de contact ou de réservation.",
+      "collectItem2": "Informations relatives au véhicule qui vous intéresse (achat ou location).",
+      "collectItem3": "Données de navigation techniques (adresse IP, type de navigateur, pages consultées) à des fins statistiques.",
+      "useTitle": "Comment nous utilisons vos données",
+      "useIntro": "Vos données sont utilisées exclusivement pour :",
+      "useItem1": "Répondre à vos demandes d'information sur un véhicule.",
+      "useItem2": "Traiter vos demandes de réservation ou d'achat.",
+      "useItem3": "Vous contacter au sujet du suivi de votre dossier.",
+      "useItem4": "Améliorer notre site et nos services.",
+      "sharingTitle": "Partage des données",
+      "sharingText": "Nous ne vendons ni ne louons vos données personnelles à des tiers. Vos informations ne sont partagées qu'avec les membres de notre équipe directement impliqués dans le traitement de votre demande, ou lorsque la loi ivoirienne nous y oblige.",
+      "retentionTitle": "Conservation des données",
+      "retentionText": "Vos données sont conservées le temps nécessaire au traitement de votre demande, puis archivées ou supprimées conformément à nos obligations légales et comptables.",
+      "rightsTitle": "Vos droits",
+      "rightsTextPrefix": "Vous disposez d'un droit d'accès, de rectification et de suppression des données vous concernant. Pour exercer ces droits, contactez-nous à l'adresse",
+      "securityTitle": "Sécurité",
+      "securityText": "Nous mettons en œuvre des mesures techniques et organisationnelles raisonnables pour protéger vos données contre tout accès, modification ou divulgation non autorisés."
+    },
+    "cookies": {
+      "title": "Gestion des cookies",
+      "whatTitle": "Qu'est-ce qu'un cookie ?",
+      "whatText": "Un cookie est un petit fichier texte déposé sur votre appareil lors de votre visite sur notre site. Il permet de mémoriser certaines informations d'une visite à l'autre et d'améliorer votre expérience de navigation.",
+      "typesTitle": "Les cookies que nous utilisons",
+      "essential": "Cookies essentiels",
+      "essentialText": "— nécessaires au bon fonctionnement du site (navigation, sécurité). Ils ne peuvent pas être désactivés.",
+      "preference": "Cookies de préférence",
+      "preferenceText": "— mémorisent vos choix (par exemple, avoir accepté ou refusé les cookies).",
+      "analytics": "Cookies de mesure d'audience",
+      "analyticsText": "— nous aident à comprendre comment les visiteurs utilisent le site, de façon anonyme, afin d'améliorer nos contenus.",
+      "manageTitle": "Gérer vos préférences",
+      "manageText": "Lors de votre première visite, une bannière vous permet d'accepter ou de refuser les cookies non essentiels. Vous pouvez également configurer votre navigateur pour bloquer ou supprimer les cookies à tout moment — le fonctionnement de certaines pages du site pourrait alors être limité.",
+      "retentionTitle": "Durée de conservation",
+      "retentionText": "Les cookies déposés sur votre appareil ont une durée de vie maximale de 13 mois, après quoi votre consentement vous sera à nouveau demandé."
+    }
+  },
+  "seo": {
+    "home": {
+      "title": "Achat & location de véhicules à Abidjan",
+      "description": "DriveHub CI, votre concessionnaire à Abidjan pour l'achat et la location de véhicules neufs et d'occasion. Large choix, financement facilité, livraison rapide."
+    },
+    "venteCatalogue": {
+      "title": "Véhicules à vendre",
+      "description": "Parcourez notre catalogue de véhicules neufs et d'occasion à vendre à Abidjan, Côte d'Ivoire. Filtrez par marque, prix, kilométrage et plus."
+    },
+    "locationCatalogue": {
+      "title": "Véhicules en location",
+      "description": "Louez un véhicule à Abidjan pour vos déplacements professionnels ou personnels. Réservation en ligne, avec ou sans chauffeur."
+    },
+    "aPropos": {
+      "title": "À propos de nous",
+      "description": "Découvrez DriveHub CI, notre histoire, nos valeurs et notre équipe dédiée à la vente et la location de véhicules à Abidjan."
+    },
+    "contact": {
+      "title": "Contactez-nous",
+      "description": "Contactez DriveHub CI par téléphone, email ou WhatsApp. Retrouvez notre adresse et nos horaires d'ouverture à Abidjan."
+    },
+    "mentionsLegales": {
+      "title": "Mentions légales",
+      "description": "Mentions légales du site DriveHub CI."
+    },
+    "politiqueConfidentialite": {
+      "title": "Politique de confidentialité",
+      "description": "Politique de confidentialité et protection des données personnelles de DriveHub CI."
+    },
+    "politiqueCookies": {
+      "title": "Politique de cookies",
+      "description": "Politique d'utilisation des cookies sur le site DriveHub CI."
+    },
+    "notrePolitique": {
+      "title": "Notre politique",
+      "description": "Nos politiques de vente et de location de véhicules chez DriveHub CI."
+    }
+  }
+}

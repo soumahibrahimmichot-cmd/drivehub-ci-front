@@ -1,0 +1,21 @@
+{
+  "vehicle": {
+    "status": {
+      "disponible": "可购买",
+      "vendu": "已售出",
+      "reserve": "已预订"
+    },
+    "fuelType": {
+      "essence": "汽油",
+      "diesel": "柴油",
+      "electrique": "电动",
+      "hybride": "混合动力"
+    }
+  },
+  "common": {
+    "language": "语言",
+    "french": "法语",
+    "english": "英语",
+    "chinese": "中文"
+  }
+}

@@ -1,0 +1,101 @@
+:root {
+  /* ─── Couleurs principales (extraites du logo DriveHub CI) ─── */
+  --color-primary-900: #0f2456; /* Bleu très foncé */
+  --color-primary-700: #1a3a7a; /* Bleu marine — couleur principale */
+  --color-primary-500: #2c55b0; /* Bleu intermédiaire */
+  --color-primary-300: #4a90d9; /* Bleu ciel — accents */
+  --color-primary-100: #e8f2fc; /* Bleu très clair — fonds */
+  --color-primary-50: #f4f9fe; /* Bleu quasi blanc — fonds très légers */
+
+  --color-green-700: #2f7a2f;
+  --color-green-600: #3d9b3d; /* Vert foncé */
+  --color-green-500: #5cb85c; /* Vert vif — CTA vente, succès */
+  --color-green-400: #7ed348; /* Vert clair — highlights */
+  --color-green-100: #ebf7eb; /* Vert très clair — fonds */
+
+  --color-gold: #f0b429; /* Doré — prix, premium */
+  --color-gold-dark: #d4960d; /* Doré foncé — hover */
+  --color-gold-light: #fef9ec; /* Doré très clair — fonds */
+
+  /* ─── Neutres (rampe complète) ─── */
+  --color-neutral-0: #ffffff;
+  --color-neutral-50: #f8f9fa;
+  --color-neutral-100: #f1f2f4;
+  --color-neutral-200: #e5e7eb;
+  --color-neutral-300: #d4d7dc;
+  --color-neutral-400: #9ca3af;
+  --color-neutral-500: #6b7280;
+  --color-neutral-700: #3f4650;
+  --color-neutral-900: #16181d;
+
+  --color-bg: var(--color-neutral-0);
+  --color-bg-alt: var(--color-neutral-50); /* Sections alternées gris très clair */
+  --color-bg-card: var(--color-neutral-0);
+  --color-border: var(--color-neutral-200);
+  --color-text-primary: var(--color-neutral-900);
+  --color-text-secondary: #575f6b;
+  --color-text-muted: var(--color-neutral-400);
+
+  /* ─── Sémantiques ─── */
+  --color-success: var(--color-green-500);
+  --color-warning: var(--color-gold);
+  --color-error: #dc2626;
+  --color-info: var(--color-primary-300);
+
+  /* ─── Typographie ─── */
+  --font-display: 'Montserrat', 'Noto Sans SC', -apple-system, sans-serif; /* Titres forts */
+  --font-body: 'Inter', 'Noto Sans SC', -apple-system, sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+
+  --leading-tight: 1.15;
+  --leading-snug: 1.35;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.65;
+
+  /* ─── Espacement ─── */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-24: 6rem;
+
+  /* ─── Rayons ─── */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-2xl: 24px;
+  --radius-full: 9999px;
+
+  /* ─── Ombres (teintées bleu marine, plus douces que du gris pur) ─── */
+  --shadow-xs: 0 1px 2px 0 rgb(15 36 86 / 0.04);
+  --shadow-sm: 0 1px 3px 0 rgb(15 36 86 / 0.07), 0 1px 2px -1px rgb(15 36 86 / 0.05);
+  --shadow-md: 0 4px 10px -2px rgb(15 36 86 / 0.1), 0 2px 4px -2px rgb(15 36 86 / 0.06);
+  --shadow-lg: 0 12px 24px -6px rgb(15 36 86 / 0.14), 0 4px 8px -4px rgb(15 36 86 / 0.08);
+  --shadow-xl: 0 24px 40px -10px rgb(15 36 86 / 0.18), 0 8px 16px -6px rgb(15 36 86 / 0.1);
+  --shadow-blue: 0 10px 24px -6px rgb(15 36 86 / 0.25);
+  --shadow-green: 0 10px 24px -6px rgb(92 184 92 / 0.35);
+  --shadow-gold: 0 10px 24px -6px rgb(240 180 41 / 0.35);
+
+  /* ─── Transitions ─── */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 450ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-spring: 550ms cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  --z-header: 50;
+  --z-overlay: 100;
+  --z-modal: 300;
+}
